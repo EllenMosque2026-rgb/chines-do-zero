@@ -1,0 +1,8 @@
+PASSO A PASSO PELO CELULAR
+1) No navegador (Chrome), abra github.com e entre. Menu ⋮ > "Versão para computador".
+2) Crie um repositório novo (+ > New repository), pode ser privado.
+3) Add file > Upload files: selecione TODOS os arquivos soltos deste pacote, EXCETO workflow-build-apk.yml. Commit.
+4) Add file > Create new file. No nome digite: .github/workflows/build-apk.yml
+   Cole o conteúdo de workflow-build-apk.yml. Commit.
+5) Aba Actions > "Gerar APK" > Run workflow. Espere 5 a 10 min.
+6) Abra a execução concluída > Artifacts > baixe chines-do-zero-apk, extraia e instale o app-debug.apk.

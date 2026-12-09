@@ -1,0 +1,7 @@
+{
+  "appId": "com.chinesdozero.app",
+  "appName": "Chinês do Zero",
+  "webDir": "www",
+  "backgroundColor": "#fffaf5",
+  "server": { "androidScheme": "https" }
+}

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#c92732">
+<title>Chinês do Zero</title>
+<style>
+:root{--red:#c92732;--red2:#a91f2a;--gold:#e8b84d;--ink:#292a30;--muted:#777984;--bg:#fffaf5;--card:#fff;--line:#eee5dc;--green:#43a66b;--blue:#4389c8;--shadow:0 8px 28px #4a1c1510}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{background:var(--bg);font-family:system-ui,-apple-system,Roboto,"Noto Sans SC","Noto Sans CJK SC",sans-serif;color:var(--ink);-webkit-user-select:none;user-select:none}
+button{font:inherit;cursor:pointer;border:0}
+.app{max-width:520px;margin:auto;min-height:100vh;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+.top{position:sticky;top:0;z-index:5;background:#fffdf9f2;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:9px;font-weight:900;color:var(--red);font-size:14px;letter-spacing:-.3px}
+.logo{width:36px;height:36px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:21px;box-shadow:0 3px 0 var(--red2)}
+.stats{display:flex;gap:8px;font-size:13px;font-weight:800}
+.pill{background:#fff1e7;border:1px solid #f3dfd1;border-radius:30px;padding:6px 10px}
+.content{padding:16px}
+.hero{background:linear-gradient(135deg,#c92732,#e04b43);border-radius:24px;color:#fff;padding:20px;box-shadow:var(--shadow)}
+.hero h1{font-size:22px;line-height:1.15;margin:0 0 6px}.hero p{margin:0 0 14px;font-size:13px;opacity:.95;line-height:1.4}
+.btn{border-radius:14px;padding:13px 16px;font-weight:850;background:var(--gold);color:#49320b;box-shadow:0 4px 0 #c8942e;display:inline-block;text-align:center}
+.btn.white{background:#fff;color:var(--red);box-shadow:0 4px 0 #e9d8d3}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 4px 0 var(--red2)}
+.btn.ghost{background:#fff3eb;color:var(--red);box-shadow:none;border:1px solid #f0d9cd}
+.btn.block{display:block;width:100%}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:20px 2px 10px}.sectionhead h2{font-size:17px;margin:0}
+.small{color:var(--muted);font-size:12px}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow);margin-bottom:12px}
+.bar{height:8px;background:#f2e9e2;border-radius:10px;overflow:hidden}.bar span{display:block;height:100%;background:var(--green);border-radius:10px}
+details.mod{background:#fff;border:1px solid var(--line);border-radius:20px;margin-bottom:10px;box-shadow:var(--shadow);overflow:hidden}
+details.mod summary{list-style:none;display:flex;align-items:center;gap:12px;padding:13px;cursor:pointer}
+details.mod summary::-webkit-details-marker{display:none}
+.mi{width:46px;height:46px;border-radius:15px;background:#fff0e8;display:grid;place-items:center;font-size:24px;flex-shrink:0}
+.mod h3{font-size:15px;margin:0 0 2px}.mod p{font-size:12px;color:var(--muted);margin:0 0 6px}
+.lrow{display:flex;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid var(--line);width:100%;background:none;text-align:left;color:var(--ink)}
+.lrow b{font-size:14px;display:block}.lrow span.s{font-size:11px;color:var(--muted)}
+.dot{width:26px;height:26px;border-radius:50%;background:#f1efed;display:grid;place-items:center;font-size:12px;font-weight:900;color:#888;flex-shrink:0}
+.dot.ok{background:var(--green);color:#fff}.dot.next{background:var(--red);color:#fff}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:10}
+.nav{background:none;color:#96939a;font-size:10px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 14px;position:relative}
+.nav b{font-size:21px}.nav.active{color:var(--red)}
+.badge{position:absolute;top:0;right:6px;background:var(--red);color:#fff;border-radius:20px;font-size:10px;padding:1px 6px}
+.title{font-size:22px;margin:4px 0 6px}
+.zh{font-size:32px;font-weight:800;letter-spacing:2px;line-height:1.25}
+.py{color:var(--blue);font-size:16px;font-weight:700}
+body.nopy .py{display:none}
+.pt{font-size:14px;color:var(--muted)}
+.snd{background:#eaf4ff;color:#2878b9;border-radius:12px;padding:9px 12px;font-weight:800;flex-shrink:0}
+.wrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.wrow:last-child{border:0}
+.top2{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.x{background:#f7eae4;color:var(--red);border-radius:12px;padding:8px 13px;font-weight:900}
+.steps{display:flex;gap:6px;flex:1}.steps i{flex:1;height:8px;border-radius:8px;background:#eadfd6}.steps i.on{background:var(--green)}.steps i.cur{background:var(--gold)}
+.bubble{border-radius:18px;padding:12px;margin:10px 0;max-width:92%}
+.bubble.A{background:#fff;border:1px solid var(--line)}.bubble.B{background:#fff1e7;margin-left:auto}
+.bubble .who{font-size:10px;font-weight:900;color:var(--red);margin-bottom:3px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);padding:14px;border-radius:14px;margin:9px 0;font-weight:750;font-size:16px;color:var(--ink)}
+.opt.correct{border-color:var(--green);background:#effaf2}.opt.wrong{border-color:#d94a4a;background:#fff0f0}
+.fb{border-radius:14px;padding:12px;margin:10px 0;font-size:14px;line-height:1.45}
+.fb.ok{background:#effaf2;color:#25683f}.fb.no{background:#fff0f0;color:#9b2c2c}
+.center{text-align:center}
+.expl{white-space:pre-wrap;line-height:1.5;font-size:15px}
+.cv{position:relative;border:2px dashed #e6d6c9;border-radius:16px;background:#fff;height:240px;touch-action:none;overflow:hidden}
+.cv .g{position:absolute;inset:0;display:grid;place-items:center;font-size:150px;color:#c9273220;pointer-events:none;font-weight:700}
+.cv canvas{position:absolute;inset:0;width:100%;height:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{background:#fff;border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-size:20px;font-weight:800;color:var(--ink)}.chip.on{border-color:var(--red);color:var(--red)}
+.flash{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
+.inp{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:14px;font:inherit;background:#fff;-webkit-user-select:text;user-select:text}
+.seg{display:flex;gap:6px}.seg button{flex:1;padding:10px;border-radius:12px;background:#fff;border:2px solid var(--line);font-weight:800;color:var(--ink)}.seg button.on{border-color:var(--red);color:var(--red);background:#fff1f1}
+.toast{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#292a30;color:#fff;padding:10px 16px;border-radius:30px;font-size:13px;z-index:20;max-width:90%;text-align:center}
+.hidden{display:none!important}
+.big{font-size:54px}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<div id="toast" class="toast hidden"></div>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>fmt(new Date());
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return fmt(d)};
+const KEY='cdz_v1';
+const defaults=()=>({done:{},xp:0,streak:0,last:'',srs:{},pinyin:true,rate:0.8});
+function load(){try{return Object.assign(defaults(),JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){return defaults()}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let S=load(), C=null, LES=[], LBY={}, U=[]; // curso, lições, índice, vocabulário único
+let toastT;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.add('hidden'),2600)}
+function touch(){const t=today();if(S.last===t)return;S.streak=(S.last===addDays(-1))?S.streak+1:1;S.last=t}
+
+/* ---------- Voz ---------- */
+let seqTok=0, warned=false;
+async function say(text,rate){
+  rate=rate||S.rate;
+  const T=window.Capacitor&&window.Capacitor.Plugins&&window.Capacitor.Plugins.TextToSpeech;
+  if(T){
+    try{await T.stop().catch(()=>{});await T.speak({text:text,lang:'zh-CN',rate:rate,pitch:1,volume:1,category:'ambient'});return true}catch(e){}
+  }
+  if('speechSynthesis' in window){
+    return new Promise(res=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=rate;u.onend=()=>res(true);u.onerror=()=>{hint();res(false)};speechSynthesis.speak(u)}catch(e){hint();res(false)}});
+  }
+  hint();return false;
+}
+function hint(){if(warned)return;warned=true;toast('Sem voz em chinês. Instale a voz em Configurações > Idioma > Saída de texto para voz.')}
+function stopSay(){seqTok++;try{const T=window.Capacitor&&window.Capacitor.Plugins&&window.Capacitor.Plugins.TextToSpeech;if(T)T.stop().catch(()=>{});if('speechSynthesis' in window)speechSynthesis.cancel()}catch(e){}}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function seq(items){const tok=++seqTok;for(const it of items){if(tok!==seqTok)return;await say(it.text,it.rate);if(tok!==seqTok)return;await wait(it.pause||500)}}
+
+/* ---------- Dados ---------- */
+function prep(){
+  LES=C.lessons.slice().sort((a,b)=>a.id<b.id?-1:1);
+  LES.forEach(l=>LBY[l.id]=l);
+  const seen=new Set();
+  LES.forEach(l=>l.vocabulary.forEach(w=>{if(!seen.has(w.hanzi)){seen.add(w.hanzi);U.push(Object.assign({lid:l.id,mod:l.module_id},w))}}));
+}
+const doneCount=()=>LES.filter(l=>S.done[l.id]).length;
+const nextLesson=()=>LES.find(l=>!S.done[l.id])||null;
+const dueWords=()=>Object.keys(S.srs).filter(k=>S.srs[k].due<=today());
+const wordByHz=hz=>U.find(w=>w.hanzi===hz);
+
+/* ---------- Layout ---------- */
+function layout(body,tab){
+  const due=dueWords().length;
+  const nav=[['','🏠','Aprender'],['review','🔁','Revisar'],['words','📖','Palavras'],['me','👤','Perfil']]
+   .map(n=>`<button class="nav ${tab===n[0]?'active':''}" data-go="#/${n[0]}"><b>${n[1]}</b>${n[2]}${n[0]==='review'&&due?`<span class="badge">${due}</span>`:''}</button>`).join('');
+  return `<header class="top"><div class="brand"><div class="logo">中</div><div>CHINÊS DO ZERO<div class="small" style="font-weight:600">${esc(C.course.target_language)}</div></div></div>
+  <div class="stats"><span class="pill">🔥 ${S.streak}</span><span class="pill">⭐ ${S.xp}</span></div></header>
+  <main class="content">${body}</main><nav class="bottom">${nav}</nav>`;
+}
+
+/* ---------- Início ---------- */
+function home(){
+  const nx=nextLesson(), n=doneCount(), tot=LES.length, due=dueWords().length;
+  let h=`<section class="hero"><h1>${nx?(n?'Continue de onde parou':'Ni hao! Vamos começar?'):'Parabéns! Curso concluído 🎉'}</h1>
+  <p>${nx?`Próxima: <b>${esc(nx.title)}</b> (${esc(nx.module)})`:'Use a revisão para manter o vocabulário fresco.'}</p>
+  ${nx?`<button class="btn white" data-go="#/lesson/${nx.id}">${n?'Continuar':'Começar'} lição ${n+1}</button>`:`<button class="btn white" data-go="#/review">Revisar palavras</button>`}</section>`;
+  h+=`<div class="card" style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-weight:800;font-size:13px;margin-bottom:8px"><span>Progresso do curso</span><span>${n}/${tot} lições</span></div><div class="bar"><span style="width:${tot?n/tot*100:0}%"></span></div></div>`;
+  if(due)h+=`<div class="card" style="display:flex;align-items:center;gap:12px"><div style="flex:1"><b>🔁 ${due} palavra${due>1?'s':''} para revisar hoje</b><div class="small">Revisão espaçada ajuda a fixar</div></div><button class="btn red" data-go="#/review">Revisar</button></div>`;
+  h+=`<div class="sectionhead"><h2>Módulos</h2></div>`;
+  C.modules.forEach(m=>{
+    const ls=m.lessons.map(id=>LBY[id]).filter(Boolean), d=ls.filter(l=>S.done[l.id]).length;
+    const open=nx&&nx.module_id===m.id;
+    h+=`<details class="mod" ${open?'open':''}><summary><div class="mi">${esc(m.emoji)}</div><div style="flex:1"><h3>${m.number}. ${esc(m.title)}</h3><p>${esc(m.description)}</p><div class="bar"><span style="width:${ls.length?d/ls.length*100:0}%"></span></div></div></summary>`;
+    ls.forEach(l=>{
+      const ok=S.done[l.id], isn=nx&&nx.id===l.id;
+      h+=`<button class="lrow" data-go="#/lesson/${l.id}"><span class="dot ${ok?'ok':isn?'next':''}">${ok?'✓':l.lesson_number}</span><span style="flex:1"><b>${esc(l.title)}</b><span class="s">${ok?`Acertos: ${S.done[l.id].score}/${S.done[l.id].total}`:esc(l.vocabulary.map(w=>w.hanzi).join(' · '))}</span></span></button>`;
+    });
+    h+=`</details>`;
+  });
+  return layout(h,'');
+}
+
+/* ---------- Lição ---------- */
+let ls=null;
+const STEPS=['Palavras','Conversa','Prática','Fim'];
+function distract(w,key,n){
+  const seen=new Set([w[key]]), out=[];
+  const c=shuffle(U.filter(x=>x.hanzi!==w.hanzi)).sort((a,b)=>(b.mod===w.mod)-(a.mod===w.mod));
+  for(const x of c){if(!seen.has(x[key])){seen.add(x[key]);out.push(x);if(out.length>=n)break}}
+  return out;
+}
+function mkQ(kind,w){
+  const ds=distract(w,kind==='pt2hz'?'hanzi':'pt',2);
+  const mk=x=>kind==='pt2hz'?{h:`<span class="zh" style="font-size:24px">${esc(x.hanzi)}</span><div class="py">${esc(x.pinyin)}</div>`,c:x===w}:{h:esc(x.pt),c:x===w};
+  const opts=shuffle([w].concat(ds).map(mk));
+  const exp=`${w.hanzi} (${w.pinyin}) = ${w.pt}`;
+  if(kind==='listen')return{kind,say:w.hanzi,prompt:'Ouça e escolha o significado',opts,exp};
+  if(kind==='hz2pt')return{kind,big:w.hanzi,py:w.pinyin,say:w.hanzi,prompt:'O que significa?',opts,exp};
+  return{kind,big:w.pt,prompt:'Qual é a palavra em chinês?',say:w.hanzi,opts,exp};
+}
+function buildQuiz(l){
+  const ex=l.exercise, qs=[];
+  const o=ex.options.map((t,i)=>({h:esc(t),c:i===ex.answer_index}));
+  qs.push({kind:'text',prompt:ex.prompt,opts:shuffle(o),exp:ex.explanation});
+  const kinds=['listen','hz2pt','pt2hz'];
+  l.vocabulary.slice(0,5).forEach((w,i)=>qs.push(mkQ(kinds[i%3],w)));
+  return qs;
+}
+function startLesson(id){
+  const l=LBY[id]; if(!l){location.hash='#/';return}
+  ls={id,step:0,qs:buildQuiz(l),qi:0,sel:null,score:0,saved:false,pen:null};
+}
+function lesson(id){
+  if(!ls||ls.id!==id)startLesson(id);
+  const l=LBY[id]; if(!l)return home();
+  let b=`<div class="top2"><button class="x" data-act="exit">✕</button><div class="steps">${STEPS.map((s,i)=>`<i class="${i<ls.step?'on':i===ls.step?'cur':''}"></i>`).join('')}</div></div>`;
+  b+=`<div class="small">${esc(l.module)} · Lição ${l.lesson_number}</div><h1 class="title">${esc(l.title)}</h1>`;
+  if(ls.step===0){
+    b+=`<p class="muted" style="margin-top:0">${esc(l.objective)}</p><button class="btn ghost block" data-act="slowall">🔊 Ouvir todas, devagar</button><div class="card" style="margin-top:12px">`;
+    l.vocabulary.forEach(w=>{b+=`<div class="wrow"><div><div class="zh">${esc(w.hanzi)}</div><div class="py">${esc(w.pinyin)}</div><div class="pt">${esc(w.pt)}</div></div><button class="snd" data-say="${esc(w.hanzi)}">🔊</button></div>`});
+    b+=`</div><button class="btn red block" data-act="next">Continuar</button>`;
+  }else if(ls.step===1){
+    if(l.explanation_pt)b+=`<div class="card"><div class="expl">${esc(l.explanation_pt)}</div></div>`;
+    b+=`<div class="sectionhead"><h2>Diálogo</h2><button class="snd" data-act="playdlg">🔊 Ouvir</button></div>`;
+    l.dialogue.forEach(d=>{b+=`<div class="bubble ${d.speaker==='B'?'B':'A'}"><div class="who">${esc(d.speaker)}</div><div style="display:flex;gap:8px;align-items:flex-start"><div style="flex:1"><div class="zh" style="font-size:24px">${esc(d.hanzi)}</div><div class="py">${esc(d.pinyin)}</div><div class="pt">${esc(d.pt)}</div></div><button class="snd" data-say="${esc(d.hanzi)}">🔊</button></div></div>`});
+    b+=`<p class="small">${esc(l.audio_script.instruction||'').replace(/ Gravações nativas.*$/,'')}</p><div style="display:flex;gap:10px"><button class="btn ghost" data-act="prev">Voltar</button><button class="btn red" style="flex:1" data-act="next">Praticar</button></div>`;
+  }else if(ls.step===2){
+    const q=ls.qs[ls.qi];
+    b+=`<div class="small" style="margin-bottom:6px">Pergunta ${ls.qi+1} de ${ls.qs.length}</div><div class="bar" style="margin-bottom:14px"><span style="width:${ls.qi/ls.qs.length*100}%"></span></div><div class="card center"><div class="muted" style="font-weight:700;margin-bottom:8px">${esc(q.prompt)}</div>`;
+    if(q.kind==='listen')b+=`<button class="snd big" data-say="${esc(q.say)}" style="padding:12px 26px">🔊</button>`;
+    if(q.kind==='hz2pt')b+=`<div class="zh">${esc(q.big)}</div><div class="py">${esc(q.py)}</div><button class="snd" data-say="${esc(q.say)}" style="margin-top:6px">🔊</button>`;
+    if(q.kind==='pt2hz')b+=`<div class="zh" style="font-size:26px;letter-spacing:0">${esc(q.big)}</div>`;
+    b+=`</div>`;
+    q.opts.forEach((o,i)=>{let c='opt';if(ls.sel!==null){if(o.c)c+=' correct';else if(i===ls.sel)c+=' wrong'}b+=`<button class="${c}" data-act="opt" data-i="${i}" ${ls.sel!==null?'disabled':''}>${o.h}</button>`});
+    if(ls.sel!==null){const ok=q.opts[ls.sel].c;b+=`<div class="fb ${ok?'ok':'no'}">${ok?'✅ Correto! ':'❌ Quase. '}${esc(q.exp)}</div><button class="btn red block" data-act="nextq">${ls.qi+1<ls.qs.length?'Continuar':'Ver resultado'}</button>`}
+  }else{
+    const tot=ls.qs.length;
+    b+=`<div class="card center"><div class="big">${ls.score===tot?'🏆':ls.score>=tot/2?'👏':'💪'}</div><h2 style="margin:6px 0">${ls.score} de ${tot} acertos</h2><div class="muted">${ls.saved?'Lição concluída!':'Falta só um passo: escrever.'}</div></div>`;
+    b+=`<div class="sectionhead"><h2>✍️ Escrita</h2></div><div class="card"><div style="margin-bottom:8px">${esc(l.writing_task)}</div><div class="chips">${l.vocabulary.map((w,i)=>`<button class="chip ${i===0?'on':''}" data-act="pick" data-hz="${esc(w.hanzi)}">${esc(w.hanzi)}</button>`).join('')}</div><div class="cv" id="cv"><div class="g" id="cvg" style="font-size:${gs(l.vocabulary[0].hanzi)}px">${esc(l.vocabulary[0].hanzi)}</div><canvas id="cnv"></canvas></div><button class="btn ghost" style="margin-top:10px" data-act="clr">Limpar</button></div>`;
+    if(l.review_prompt)b+=`<div class="card"><b>💬 Para pensar</b><div class="muted" style="margin-top:4px">${esc(l.review_prompt)}</div></div>`;
+    b+=ls.saved?`<button class="btn red block" data-act="finish">Voltar ao início</button>`:`<button class="btn red block" data-act="complete">Concluir lição (+${20+ls.score*10} XP)</button>`;
+  }
+  return `<div class="content" style="padding-top:calc(14px + env(safe-area-inset-top))">${b}</div>`;
+}
+const gs=h=>Math.min(150,Math.floor(300/Math.max(1,[...h].length)));
+function completeLesson(){
+  const l=LBY[ls.id], prev=S.done[ls.id];
+  const gain=20+ls.score*10;
+  S.xp+=prev?Math.round(gain/4):gain;
+  S.done[ls.id]={score:Math.max(ls.score,prev?prev.score:0),total:ls.qs.length,ts:Date.now()};
+  l.vocabulary.forEach(w=>{if(!S.srs[w.hanzi])S.srs[w.hanzi]={box:0,due:today()}});
+  touch();save();ls.saved=true;toast('+'+gain+' XP!');render();
+}
+
+/* ---------- Revisão ---------- */
+let rv=null;
+const BOX=[1,2,4,7,15];
+function review(){
+  if(!rv)rv={q:shuffle(dueWords()),i:0,show:false,total:0};
+  if(!rv.total)rv.total=rv.q.length;
+  let b=`<div class="sectionhead"><h2>🔁 Revisão espaçada</h2></div>`;
+  if(!Object.keys(S.srs).length)b+=`<div class="card center"><div class="big">📚</div><p>As palavras entram na revisão quando você conclui lições.</p><button class="btn red" data-go="#/">Ir para as lições</button></div>`;
+  else if(rv.i>=rv.q.length)b+=`<div class="card center"><div class="big">${rv.total?'🎉':'✅'}</div><h2>${rv.total?'Revisão concluída!':'Nada para revisar hoje'}</h2><p class="muted">Volte amanhã para manter a sequência.</p><button class="btn red" data-go="#/">Voltar</button></div>`;
+  else{
+    const w=wordByHz(rv.q[rv.i]);
+    b+=`<div class="small" style="margin-bottom:6px">${rv.i+1} de ${rv.q.length}</div><div class="bar" style="margin-bottom:14px"><span style="width:${rv.i/rv.q.length*100}%"></span></div>
+    <div class="card flash"><div class="zh" style="font-size:52px">${esc(w.hanzi)}</div>
+    ${rv.show?`<div class="py" style="font-size:20px">${esc(w.pinyin)}</div><div style="font-size:20px;font-weight:800">${esc(w.pt)}</div>`:`<div class="muted">Você lembra o significado?</div>`}
+    <button class="snd" data-say="${esc(w.hanzi)}">🔊</button></div>`;
+    b+=rv.show?`<div style="display:flex;gap:10px"><button class="btn ghost" style="flex:1" data-act="rv0">Errei</button><button class="btn red" style="flex:1" data-act="rv1">Acertei</button></div>`:`<button class="btn red block" data-act="rvshow">Mostrar resposta</button>`;
+  }
+  return layout(b,'review');
+}
+
+/* ---------- Palavras ---------- */
+function wordsList(q){
+  q=norm(q||'');
+  const r=U.filter(w=>!q||norm(w.hanzi+' '+w.pinyin+' '+w.pt).includes(q));
+  if(!r.length)return '<p class="muted center">Nada encontrado.</p>';
+  return r.map(w=>{const k=S.srs[w.hanzi];return `<div class="wrow"><div><div class="zh" style="font-size:24px">${esc(w.hanzi)}</div><div class="py">${esc(w.pinyin)}</div><div class="pt">${esc(w.pt)}${k?' · ✓':''}</div></div><button class="snd" data-say="${esc(w.hanzi)}">🔊</button></div>`}).join('');
+}
+function words(){
+  return layout(`<div class="sectionhead"><h2>📖 Vocabulário (${U.length})</h2></div><input class="inp" id="q" placeholder="Buscar em chinês, pinyin ou português" autocomplete="off"><div class="card" style="margin-top:12px" id="wl">${wordsList('')}</div>`,'words');
+}
+
+/* ---------- Perfil ---------- */
+let confirmReset=false;
+function me(){
+  const n=doneCount(), tot=LES.length;
+  const b=`<div class="sectionhead"><h2>👤 Perfil</h2></div>
+  <div class="card"><div class="wrow"><span>Lições concluídas</span><b>${n}/${tot}</b></div><div class="wrow"><span>Palavras na revisão</span><b>${Object.keys(S.srs).length}</b></div><div class="wrow"><span>XP total</span><b>${S.xp}</b></div><div class="wrow"><span>Sequência de dias</span><b>🔥 ${S.streak}</b></div></div>
+  <div class="card"><b>Mostrar pinyin</b><div class="seg" style="margin-top:8px"><button class="${S.pinyin?'on':''}" data-act="py1">Sim</button><button class="${S.pinyin?'':'on'}" data-act="py0">Não</button></div>
+  <b style="display:block;margin-top:14px">Velocidade da voz</b><div class="seg" style="margin-top:8px">${[[0.55,'Lenta'],[0.8,'Normal'],[1,'Natural']].map(r=>`<button class="${S.rate===r[0]?'on':''}" data-act="rate" data-r="${r[0]}">${r[1]}</button>`).join('')}</div></div>
+  <div class="card"><button class="btn ghost block" data-act="reset">${confirmReset?'Toque de novo para APAGAR tudo':'Zerar progresso'}</button></div>
+  <p class="small center">${esc(C.course.name)} v${esc(C.course.version)} · ${esc(C.course.level)}<br>${esc(C.course.disclaimer)}<br>Seu progresso fica salvo só neste aparelho.</p>`;
+  return layout(b,'me');
+}
+
+/* ---------- Roteador ---------- */
+let lastRoute='';
+function render(){
+  const p=(location.hash||'#/').split('/'), r=p[1]||'', a=p[2]||'';
+  if(r!=='lesson')ls=null;
+  if(r!=='review')rv=null;
+  if(r!==lastRoute)stopSay();
+  document.body.classList.toggle('nopy',!S.pinyin);
+  const y=window.scrollY;
+  app.innerHTML=r==='lesson'?lesson(a):r==='review'?review():r==='words'?words():r==='me'?me():home();
+  if(r!==lastRoute)window.scrollTo(0,0);else window.scrollTo(0,y);
+  lastRoute=r;
+  if(r==='lesson'&&ls){
+    if(ls.step===3)initCanvas();
+    if(ls.step===2&&ls.sel===null&&ls.qs[ls.qi].kind==='listen'){const tx=ls.qs[ls.qi].say,id=ls.id,qi=ls.qi;setTimeout(()=>{if(ls&&ls.id===id&&ls.qi===qi&&ls.sel===null)say(tx)},300)}
+  }
+  if(r==='review'&&rv&&rv.i<rv.q.length&&!rv.show){const tx=rv.q[rv.i],ii=rv.i;setTimeout(()=>{if(rv&&rv.i===ii&&!rv.show)say(tx)},300)}
+  const qi=$('#q');if(qi)qi.addEventListener('input',()=>{$('#wl').innerHTML=wordsList(qi.value)});
+}
+
+/* ---------- Canvas de escrita ---------- */
+function initCanvas(){
+  const cv=$('#cnv'),box=$('#cv');if(!cv)return;
+  const dpr=window.devicePixelRatio||1,w=box.clientWidth,h=box.clientHeight;
+  cv.width=w*dpr;cv.height=h*dpr;
+  const g=cv.getContext('2d');g.scale(dpr,dpr);g.lineWidth=9;g.lineCap='round';g.lineJoin='round';g.strokeStyle='#292a30';
+  let down=false;
+  const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);const[x,y]=pos(e);g.beginPath();g.moveTo(x,y);g.lineTo(x+.1,y+.1);g.stroke();e.preventDefault()});
+  cv.addEventListener('pointermove',e=>{if(!down)return;const[x,y]=pos(e);g.lineTo(x,y);g.stroke();g.beginPath();g.moveTo(x,y)});
+  const up=()=>{down=false};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  cv.clear=()=>g.clearRect(0,0,w,h);
+}
+
+/* ---------- Eventos ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-go],[data-say],[data-act]');if(!t)return;
+  if(t.dataset.go!==undefined){if(location.hash===t.dataset.go)render();else location.hash=t.dataset.go;return}
+  if(t.dataset.say!==undefined){say(t.dataset.say);return}
+  const act=t.dataset.act, l=ls&&LBY[ls.id];
+  switch(act){
+    case 'exit':history.length>1?history.back():(location.hash='#/');break;
+    case 'finish':location.hash='#/';break;
+    case 'next':ls.step++;render();break;
+    case 'prev':ls.step--;render();break;
+    case 'slowall':seq(l.audio_script.slow.map(s=>({text:s.text,rate:0.55,pause:s.pause_ms||900})));break;
+    case 'playdlg':seq(l.dialogue.map(d=>({text:d.hanzi,rate:S.rate,pause:700})));break;
+    case 'opt':{if(ls.sel!==null)break;ls.sel=+t.dataset.i;const q=ls.qs[ls.qi];if(q.opts[ls.sel].c)ls.score++;render();if(q.opts[ls.sel].c&&q.say&&q.kind!=='listen')say(q.say);break}
+    case 'nextq':ls.sel=null;ls.qi++;if(ls.qi>=ls.qs.length)ls.step=3;render();break;
+    case 'pick':{document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===t));$('#cvg').textContent=t.dataset.hz;$('#cvg').style.fontSize=gs(t.dataset.hz)+'px';const c=$('#cnv');c&&c.clear&&c.clear();break}
+    case 'clr':{const c=$('#cnv');c&&c.clear&&c.clear();break}
+    case 'complete':completeLesson();break;
+    case 'rvshow':rv.show=true;render();break;
+    case 'rv0':case 'rv1':{
+      const k=rv.q[rv.i],s=S.srs[k]||(S.srs[k]={box:0,due:today()});
+      if(act==='rv1'){s.box=Math.min(s.box+1,BOX.length-1);s.due=addDays(BOX[s.box]);S.xp+=2}
+      else{s.box=0;s.due=today();rv.q.push(k)}
+      touch();save();rv.i++;rv.show=false;render();break}
+    case 'py1':S.pinyin=true;save();render();break;
+    case 'py0':S.pinyin=false;save();render();break;
+    case 'rate':S.rate=+t.dataset.r;save();render();say('你好');break;
+    case 'reset':if(!confirmReset){confirmReset=true;render();setTimeout(()=>{confirmReset=false},4000)}else{confirmReset=false;S=defaults();save();toast('Progresso apagado');render()}break;
+  }
+});
+window.addEventListener('hashchange',render);
+
+fetch('course.json').then(r=>r.json()).then(j=>{C=j;prep();render()}).catch(()=>{app.innerHTML='<p style="padding:30px">Não foi possível carregar o curso.</p>'});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,5747 @@
+{
+  "course": {
+    "name": "Chinês do Zero",
+    "name_zh": "中文从零开始",
+    "language_ui": "pt-BR",
+    "target_language": "Mandarim padrão (Putonghua)",
+    "script": "Chinês simplificado",
+    "level": "Iniciante absoluto / introdutório A1",
+    "version": "1.0.0",
+    "disclaimer": "Material introdutório autoral. Não substitui avaliação ou certificação oficial HSK."
+  },
+  "modules": [
+    {
+      "id": "m01",
+      "number": 1,
+      "title": "Primeiros passos",
+      "description": "Pinyin, tons e cumprimentos",
+      "emoji": "👋",
+      "lessons": [
+        "m01l01",
+        "m01l02",
+        "m01l03",
+        "m01l04",
+        "m01l05"
+      ]
+    },
+    {
+      "id": "m02",
+      "number": 2,
+      "title": "Apresentação pessoal",
+      "description": "Nome, idade e nacionalidade",
+      "emoji": "🙋",
+      "lessons": [
+        "m02l01",
+        "m02l02",
+        "m02l03",
+        "m02l04",
+        "m02l05"
+      ]
+    },
+    {
+      "id": "m03",
+      "number": 3,
+      "title": "Números e datas",
+      "description": "Números, dias e horários",
+      "emoji": "🔢",
+      "lessons": [
+        "m03l01",
+        "m03l02",
+        "m03l03",
+        "m03l04",
+        "m03l05"
+      ]
+    },
+    {
+      "id": "m04",
+      "number": 4,
+      "title": "Família e pessoas",
+      "description": "Família e descrições",
+      "emoji": "👨‍👩‍👧",
+      "lessons": [
+        "m04l01",
+        "m04l02",
+        "m04l03",
+        "m04l04",
+        "m04l05"
+      ]
+    },
+    {
+      "id": "m05",
+      "number": 5,
+      "title": "Alimentação e restaurantes",
+      "description": "Comidas, bebidas e pedidos",
+      "emoji": "🥟",
+      "lessons": [
+        "m05l01",
+        "m05l02",
+        "m05l03",
+        "m05l04",
+        "m05l05"
+      ]
+    },
+    {
+      "id": "m06",
+      "number": 6,
+      "title": "Lugares e direções",
+      "description": "Cidade e transportes",
+      "emoji": "🗺️",
+      "lessons": [
+        "m06l01",
+        "m06l02",
+        "m06l03",
+        "m06l04",
+        "m06l05"
+      ]
+    },
+    {
+      "id": "m07",
+      "number": 7,
+      "title": "Compras e dinheiro",
+      "description": "Preços e lojas",
+      "emoji": "🛍️",
+      "lessons": [
+        "m07l01",
+        "m07l02",
+        "m07l03",
+        "m07l04",
+        "m07l05"
+      ]
+    },
+    {
+      "id": "m08",
+      "number": 8,
+      "title": "Rotina e cotidiano",
+      "description": "Verbos e atividades diárias",
+      "emoji": "⏰",
+      "lessons": [
+        "m08l01",
+        "m08l02",
+        "m08l03",
+        "m08l04",
+        "m08l05"
+      ]
+    },
+    {
+      "id": "m09",
+      "number": 9,
+      "title": "Trabalho e negócios",
+      "description": "Profissões e empresas",
+      "emoji": "💼",
+      "lessons": [
+        "m09l01",
+        "m09l02",
+        "m09l03",
+        "m09l04",
+        "m09l05"
+      ]
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "title": "Viagens e hospedagem",
+      "description": "Aeroporto e hotel",
+      "emoji": "✈️",
+      "lessons": [
+        "m10l01",
+        "m10l02",
+        "m10l03",
+        "m10l04",
+        "m10l05"
+      ]
+    },
+    {
+      "id": "m11",
+      "number": 11,
+      "title": "Construção de conversas",
+      "description": "Perguntas e diálogos",
+      "emoji": "💬",
+      "lessons": [
+        "m11l01",
+        "m11l02",
+        "m11l03",
+        "m11l04",
+        "m11l05"
+      ]
+    },
+    {
+      "id": "m12",
+      "number": 12,
+      "title": "Revisão e avaliação final",
+      "description": "Revisão e avaliação",
+      "emoji": "🏆",
+      "lessons": [
+        "m12l01",
+        "m12l02",
+        "m12l03",
+        "m12l04",
+        "m12l05"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m01l01",
+      "module_id": "m01",
+      "module": "Primeiros passos",
+      "lesson_number": 1,
+      "title": "O que é mandarim?",
+      "objective": "Aprender e utilizar o vocabulário de o que é mandarim? em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "普通话",
+          "pinyin": "Pǔtōnghuà",
+          "pt": "mandarim padrão"
+        },
+        {
+          "hanzi": "中文",
+          "pinyin": "Zhōngwén",
+          "pt": "língua chinesa"
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "pt": "China"
+        }
+      ],
+      "explanation_pt": "Mandarim padrão é a variedade ensinada neste curso. Os caracteres usados são simplificados.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "pt": "Olá!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "pt": "Olá!"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "普通话",
+            "pause_ms": 900
+          },
+          {
+            "text": "中文",
+            "pause_ms": 900
+          },
+          {
+            "text": "中国",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你好！"
+          },
+          {
+            "speaker": "B",
+            "text": "你好！"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “普通话”?",
+        "options": [
+          "mandarim padrão",
+          "China",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "普通话 (Pǔtōnghuà) significa mandarim padrão."
+      },
+      "writing_task": "Copie 普通话 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m01l02",
+      "module_id": "m01",
+      "module": "Primeiros passos",
+      "lesson_number": 2,
+      "title": "Pinyin e sons iniciais",
+      "objective": "Aprender e utilizar o vocabulário de pinyin e sons iniciais em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "你好",
+          "pinyin": "Nǐ hǎo",
+          "pt": "olá"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "Wǒ",
+          "pt": "eu"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "Nǐ",
+          "pt": "você"
+        }
+      ],
+      "explanation_pt": "Pinyin representa sons com letras latinas; não é uma tradução nem um alfabeto português.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "pt": "Bom dia!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "pt": "Bom dia!"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "你好",
+            "pause_ms": 900
+          },
+          {
+            "text": "我",
+            "pause_ms": 900
+          },
+          {
+            "text": "你",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "早上好！"
+          },
+          {
+            "speaker": "B",
+            "text": "早上好！"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “你好”?",
+        "options": [
+          "olá",
+          "você",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "你好 (Nǐ hǎo) significa olá."
+      },
+      "writing_task": "Copie 你好 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m01l03",
+      "module_id": "m01",
+      "module": "Primeiros passos",
+      "lesson_number": 3,
+      "title": "Os quatro tons",
+      "objective": "Aprender e utilizar o vocabulário de os quatro tons em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "pt": "mãe"
+        },
+        {
+          "hanzi": "麻",
+          "pinyin": "má",
+          "pt": "cânhamo"
+        },
+        {
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "pt": "cavalo"
+        },
+        {
+          "hanzi": "骂",
+          "pinyin": "mà",
+          "pt": "repreender"
+        }
+      ],
+      "explanation_pt": "Treine o contorno tonal. O tom muda o significado da sílaba.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "pt": "Como você está?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我很好，谢谢。你呢？",
+          "pinyin": "Wǒ hěn hǎo, xièxie. Nǐ ne?",
+          "pt": "Estou muito bem, obrigado(a). E você?"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "妈",
+            "pause_ms": 900
+          },
+          {
+            "text": "麻",
+            "pause_ms": 900
+          },
+          {
+            "text": "马",
+            "pause_ms": 900
+          },
+          {
+            "text": "骂",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你好吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我很好，谢谢。你呢？"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “妈”?",
+        "options": [
+          "mãe",
+          "repreender",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "妈 (mā) significa mãe."
+      },
+      "writing_task": "Copie 妈 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m01l04",
+      "module_id": "m01",
+      "module": "Primeiros passos",
+      "lesson_number": 4,
+      "title": "Cumprimentos",
+      "objective": "Aprender e utilizar o vocabulário de cumprimentos em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "你好",
+          "pinyin": "Nǐ hǎo",
+          "pt": "olá"
+        },
+        {
+          "hanzi": "早上好",
+          "pinyin": "Zǎoshang hǎo",
+          "pt": "bom dia"
+        },
+        {
+          "hanzi": "晚上好",
+          "pinyin": "Wǎnshang hǎo",
+          "pt": "boa noite"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "Zàijiàn",
+          "pt": "até logo"
+        }
+      ],
+      "explanation_pt": "你好 é um cumprimento geral. 再见 é usado ao se despedir.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "pt": "Obrigado(a)!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "pt": "De nada."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "你好",
+            "pause_ms": 900
+          },
+          {
+            "text": "早上好",
+            "pause_ms": 900
+          },
+          {
+            "text": "晚上好",
+            "pause_ms": 900
+          },
+          {
+            "text": "再见",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "谢谢！"
+          },
+          {
+            "speaker": "B",
+            "text": "不客气。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “你好”?",
+        "options": [
+          "olá",
+          "até logo",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "你好 (Nǐ hǎo) significa olá."
+      },
+      "writing_task": "Copie 你好 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m01l05",
+      "module_id": "m01",
+      "module": "Primeiros passos",
+      "lesson_number": 5,
+      "title": "Agradecimentos e cortesia",
+      "objective": "Aprender e utilizar o vocabulário de agradecimentos e cortesia em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "Xièxie",
+          "pt": "obrigado(a)"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "Bú kèqi",
+          "pt": "de nada"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "Duìbuqǐ",
+          "pt": "desculpe"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "Méi guānxi",
+          "pt": "não tem problema"
+        }
+      ],
+      "explanation_pt": "Em 不客气, o 不 muda para segundo tom antes de uma sílaba de quarto tom: bú kèqi.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "pt": "Até logo!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "pt": "Até logo!"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "谢谢",
+            "pause_ms": 900
+          },
+          {
+            "text": "不客气",
+            "pause_ms": 900
+          },
+          {
+            "text": "对不起",
+            "pause_ms": 900
+          },
+          {
+            "text": "没关系",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "再见！"
+          },
+          {
+            "speaker": "B",
+            "text": "再见！"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “谢谢”?",
+        "options": [
+          "obrigado(a)",
+          "não tem problema",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "谢谢 (Xièxie) significa obrigado(a)."
+      },
+      "writing_task": "Copie 谢谢 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m02l01",
+      "module_id": "m02",
+      "module": "Apresentação pessoal",
+      "lesson_number": 1,
+      "title": "Pronomes pessoais",
+      "objective": "Aprender e utilizar o vocabulário de pronomes pessoais em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "我",
+          "pinyin": "Wǒ",
+          "pt": "eu"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "Nǐ",
+          "pt": "você"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "Tā",
+          "pt": "ele"
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "Tā",
+          "pt": "ela"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "Wǒmen",
+          "pt": "nós"
+        }
+      ],
+      "explanation_pt": "他 e 她 têm pronúncia idêntica: tā.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "pt": "Como você se chama?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我叫安娜。",
+          "pinyin": "Wǒ jiào Ānnà.",
+          "pt": "Eu me chamo Ana."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "我",
+            "pause_ms": 900
+          },
+          {
+            "text": "你",
+            "pause_ms": 900
+          },
+          {
+            "text": "他",
+            "pause_ms": 900
+          },
+          {
+            "text": "她",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你叫什么名字？"
+          },
+          {
+            "speaker": "B",
+            "text": "我叫安娜。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “我”?",
+        "options": [
+          "eu",
+          "nós",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "我 (Wǒ) significa eu."
+      },
+      "writing_task": "Copie 我 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m02l02",
+      "module_id": "m02",
+      "module": "Apresentação pessoal",
+      "lesson_number": 2,
+      "title": "Dizer o próprio nome",
+      "objective": "Aprender e utilizar o vocabulário de dizer o próprio nome em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "叫",
+          "pinyin": "Jiào",
+          "pt": "chamar-se"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "Míngzi",
+          "pt": "nome"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "Shénme",
+          "pt": "o que/qual"
+        }
+      ],
+      "explanation_pt": "Estrutura: 我叫… (Wǒ jiào…) = Eu me chamo…",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "pt": "De que país você é?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我是巴西人。",
+          "pinyin": "Wǒ shì Bāxī rén.",
+          "pt": "Sou brasileiro(a)."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "叫",
+            "pause_ms": 900
+          },
+          {
+            "text": "名字",
+            "pause_ms": 900
+          },
+          {
+            "text": "什么",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你是哪国人？"
+          },
+          {
+            "speaker": "B",
+            "text": "我是巴西人。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “叫”?",
+        "options": [
+          "chamar-se",
+          "o que/qual",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "叫 (Jiào) significa chamar-se."
+      },
+      "writing_task": "Copie 叫 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m02l03",
+      "module_id": "m02",
+      "module": "Apresentação pessoal",
+      "lesson_number": 3,
+      "title": "Ser e nacionalidade",
+      "objective": "Aprender e utilizar o vocabulário de ser e nacionalidade em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "是",
+          "pinyin": "Shì",
+          "pt": "ser"
+        },
+        {
+          "hanzi": "巴西",
+          "pinyin": "Bāxī",
+          "pt": "Brasil"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "Rén",
+          "pt": "pessoa"
+        },
+        {
+          "hanzi": "巴西人",
+          "pinyin": "Bāxī rén",
+          "pt": "brasileiro(a)"
+        }
+      ],
+      "explanation_pt": "Estrutura: 我是巴西人。Wǒ shì Bāxī rén. = Sou brasileiro(a).",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你是学生吗？",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "pt": "Você é estudante?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是，我是学生。",
+          "pinyin": "Shì, wǒ shì xuésheng.",
+          "pt": "Sim, sou estudante."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "是",
+            "pause_ms": 900
+          },
+          {
+            "text": "巴西",
+            "pause_ms": 900
+          },
+          {
+            "text": "人",
+            "pause_ms": 900
+          },
+          {
+            "text": "巴西人",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你是学生吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "是，我是学生。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “是”?",
+        "options": [
+          "ser",
+          "brasileiro(a)",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "是 (Shì) significa ser."
+      },
+      "writing_task": "Copie 是 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m02l04",
+      "module_id": "m02",
+      "module": "Apresentação pessoal",
+      "lesson_number": 4,
+      "title": "Perguntar como alguém está",
+      "objective": "Aprender e utilizar o vocabulário de perguntar como alguém está em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "你好吗",
+          "pinyin": "Nǐ hǎo ma",
+          "pt": "como você está?"
+        },
+        {
+          "hanzi": "很好",
+          "pinyin": "Hěn hǎo",
+          "pt": "muito bem"
+        },
+        {
+          "hanzi": "还好",
+          "pinyin": "Hái hǎo",
+          "pt": "mais ou menos/bem"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "Ne",
+          "pt": "e…?"
+        }
+      ],
+      "explanation_pt": "吗 transforma uma afirmação em pergunta de sim/não. 呢 pode devolver uma pergunta: 你呢？",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "pt": "Como você está?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我很好。你呢？",
+          "pinyin": "Wǒ hěn hǎo. Nǐ ne?",
+          "pt": "Estou bem. E você?"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "你好吗",
+            "pause_ms": 900
+          },
+          {
+            "text": "很好",
+            "pause_ms": 900
+          },
+          {
+            "text": "还好",
+            "pause_ms": 900
+          },
+          {
+            "text": "呢",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你好吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我很好。你呢？"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “你好吗”?",
+        "options": [
+          "como você está?",
+          "e…?",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "你好吗 (Nǐ hǎo ma) significa como você está?."
+      },
+      "writing_task": "Copie 你好吗 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m02l05",
+      "module_id": "m02",
+      "module": "Apresentação pessoal",
+      "lesson_number": 5,
+      "title": "Apresentar outra pessoa",
+      "objective": "Aprender e utilizar o vocabulário de apresentar outra pessoa em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "这",
+          "pinyin": "Zhè",
+          "pt": "este/esta"
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "Nà",
+          "pt": "aquele/aquela"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "Péngyou",
+          "pt": "amigo(a)"
+        },
+        {
+          "hanzi": "他是…",
+          "pinyin": "Tā shì…",
+          "pt": "ele é…"
+        }
+      ],
+      "explanation_pt": "这 é usado para indicar algo ou alguém próximo; 那 indica algo ou alguém mais distante.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这是我的朋友。",
+          "pinyin": "Zhè shì wǒ de péngyou.",
+          "pt": "Este(a) é meu(minha) amigo(a)."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你好，很高兴认识你。",
+          "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ.",
+          "pt": "Olá, muito prazer em conhecer você."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "这",
+            "pause_ms": 900
+          },
+          {
+            "text": "那",
+            "pause_ms": 900
+          },
+          {
+            "text": "朋友",
+            "pause_ms": 900
+          },
+          {
+            "text": "他是…",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "这是我的朋友。"
+          },
+          {
+            "speaker": "B",
+            "text": "你好，很高兴认识你。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “这”?",
+        "options": [
+          "este/esta",
+          "ele é…",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "这 (Zhè) significa este/esta."
+      },
+      "writing_task": "Copie 这 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m03l01",
+      "module_id": "m03",
+      "module": "Números e datas",
+      "lesson_number": 1,
+      "title": "Números de 0 a 10",
+      "objective": "Aprender e utilizar o vocabulário de números de 0 a 10 em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "零",
+          "pinyin": "Líng",
+          "pt": "zero"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "Yī",
+          "pt": "um"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "Èr",
+          "pt": "dois"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "Sān",
+          "pt": "três"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "Sì",
+          "pt": "quatro"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "Wǔ",
+          "pt": "cinco"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "Liù",
+          "pt": "seis"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "Qī",
+          "pt": "sete"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "Bā",
+          "pt": "oito"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "Jiǔ",
+          "pt": "nove"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "Shí",
+          "pt": "dez"
+        }
+      ],
+      "explanation_pt": "Atenção: 二 (èr) e 两 (liǎng) são usados em contextos diferentes. 两 aparece frequentemente antes de classificadores.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "pt": "Quantos anos você tem?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我二十岁。",
+          "pinyin": "Wǒ èrshí suì.",
+          "pt": "Tenho vinte anos."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "零",
+            "pause_ms": 900
+          },
+          {
+            "text": "一",
+            "pause_ms": 900
+          },
+          {
+            "text": "二",
+            "pause_ms": 900
+          },
+          {
+            "text": "三",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你几岁？"
+          },
+          {
+            "speaker": "B",
+            "text": "我二十岁。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “零”?",
+        "options": [
+          "zero",
+          "dez",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "零 (Líng) significa zero."
+      },
+      "writing_task": "Copie 零 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m03l02",
+      "module_id": "m03",
+      "module": "Números e datas",
+      "lesson_number": 2,
+      "title": "Dezenas e idade",
+      "objective": "Aprender e utilizar o vocabulário de dezenas e idade em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "十一",
+          "pinyin": "Shíyī",
+          "pt": "onze"
+        },
+        {
+          "hanzi": "二十",
+          "pinyin": "Èrshí",
+          "pt": "vinte"
+        },
+        {
+          "hanzi": "三十",
+          "pinyin": "Sānshí",
+          "pt": "trinta"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "Suì",
+          "pt": "anos de idade"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "Jǐ",
+          "pt": "quantos"
+        }
+      ],
+      "explanation_pt": "Para dizer a idade: 我三十岁。Wǒ sānshí suì. = Tenho 30 anos.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "pt": "Que dia da semana é hoje?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "今天星期五。",
+          "pinyin": "Jīntiān xīngqīwǔ.",
+          "pt": "Hoje é sexta-feira."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "十一",
+            "pause_ms": 900
+          },
+          {
+            "text": "二十",
+            "pause_ms": 900
+          },
+          {
+            "text": "三十",
+            "pause_ms": 900
+          },
+          {
+            "text": "岁",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "今天星期几？"
+          },
+          {
+            "speaker": "B",
+            "text": "今天星期五。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “十一”?",
+        "options": [
+          "onze",
+          "quantos",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "十一 (Shíyī) significa onze."
+      },
+      "writing_task": "Copie 十一 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m03l03",
+      "module_id": "m03",
+      "module": "Números e datas",
+      "lesson_number": 3,
+      "title": "Dias da semana",
+      "objective": "Aprender e utilizar o vocabulário de dias da semana em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "星期",
+          "pinyin": "Xīngqī",
+          "pt": "semana"
+        },
+        {
+          "hanzi": "星期一",
+          "pinyin": "Xīngqīyī",
+          "pt": "segunda-feira"
+        },
+        {
+          "hanzi": "星期五",
+          "pinyin": "Xīngqīwǔ",
+          "pt": "sexta-feira"
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "Xīngqītiān",
+          "pt": "domingo"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "Jīntiān",
+          "pt": "hoje"
+        }
+      ],
+      "explanation_pt": "Dias da semana são formados por 星期 + número; domingo também pode ser 星期日.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你的生日是几月几号？",
+          "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+          "pt": "Qual é a data do seu aniversário?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "五月十号。",
+          "pinyin": "Wǔ yuè shí hào.",
+          "pt": "Dez de maio."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "星期",
+            "pause_ms": 900
+          },
+          {
+            "text": "星期一",
+            "pause_ms": 900
+          },
+          {
+            "text": "星期五",
+            "pause_ms": 900
+          },
+          {
+            "text": "星期天",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你的生日是几月几号？"
+          },
+          {
+            "speaker": "B",
+            "text": "五月十号。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “星期”?",
+        "options": [
+          "semana",
+          "hoje",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "星期 (Xīngqī) significa semana."
+      },
+      "writing_task": "Copie 星期 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m03l04",
+      "module_id": "m03",
+      "module": "Números e datas",
+      "lesson_number": 4,
+      "title": "Meses e datas",
+      "objective": "Aprender e utilizar o vocabulário de meses e datas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "月",
+          "pinyin": "Yuè",
+          "pt": "mês"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "Hào",
+          "pt": "dia do mês"
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "Nián",
+          "pt": "ano"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "Shēngrì",
+          "pt": "aniversário"
+        },
+        {
+          "hanzi": "几月几号",
+          "pinyin": "Jǐ yuè jǐ hào",
+          "pt": "que dia?"
+        }
+      ],
+      "explanation_pt": "A ordem da data é ano, mês e dia: 2026年12月8号.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "pt": "Que horas são agora?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "三点半。",
+          "pinyin": "Sān diǎn bàn.",
+          "pt": "Três e meia."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "月",
+            "pause_ms": 900
+          },
+          {
+            "text": "号",
+            "pause_ms": 900
+          },
+          {
+            "text": "年",
+            "pause_ms": 900
+          },
+          {
+            "text": "生日",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "现在几点？"
+          },
+          {
+            "speaker": "B",
+            "text": "三点半。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “月”?",
+        "options": [
+          "mês",
+          "que dia?",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "月 (Yuè) significa mês."
+      },
+      "writing_task": "Copie 月 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m03l05",
+      "module_id": "m03",
+      "module": "Números e datas",
+      "lesson_number": 5,
+      "title": "Horas e compromissos",
+      "objective": "Aprender e utilizar o vocabulário de horas e compromissos em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "点",
+          "pinyin": "Diǎn",
+          "pt": "hora"
+        },
+        {
+          "hanzi": "分",
+          "pinyin": "Fēn",
+          "pt": "minuto"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "Xiànzài",
+          "pt": "agora"
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "Bàn",
+          "pt": "meia/metade"
+        },
+        {
+          "hanzi": "几点",
+          "pinyin": "Jǐ diǎn",
+          "pt": "que horas?"
+        }
+      ],
+      "explanation_pt": "三点半 (sān diǎn bàn) significa três e meia.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你什么时候有空？",
+          "pinyin": "Nǐ shénme shíhou yǒu kòng?",
+          "pt": "Quando você está livre?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "星期天有空。",
+          "pinyin": "Xīngqītiān yǒu kòng.",
+          "pt": "Estou livre no domingo."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "点",
+            "pause_ms": 900
+          },
+          {
+            "text": "分",
+            "pause_ms": 900
+          },
+          {
+            "text": "现在",
+            "pause_ms": 900
+          },
+          {
+            "text": "半",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你什么时候有空？"
+          },
+          {
+            "speaker": "B",
+            "text": "星期天有空。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “点”?",
+        "options": [
+          "hora",
+          "que horas?",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "点 (Diǎn) significa hora."
+      },
+      "writing_task": "Copie 点 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m04l01",
+      "module_id": "m04",
+      "module": "Família e pessoas",
+      "lesson_number": 1,
+      "title": "Família próxima",
+      "objective": "Aprender e utilizar o vocabulário de família próxima em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "家",
+          "pinyin": "Jiā",
+          "pt": "casa/família"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "Bàba",
+          "pt": "pai"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "Māma",
+          "pt": "mãe"
+        },
+        {
+          "hanzi": "父母",
+          "pinyin": "Fùmǔ",
+          "pt": "pais"
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "Háizi",
+          "pt": "criança/filho"
+        }
+      ],
+      "explanation_pt": "爸爸 e 妈妈 são formas comuns e afetivas para pai e mãe.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "pt": "Quantas pessoas há na sua família?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "pt": "Na minha família há quatro pessoas."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "家",
+            "pause_ms": 900
+          },
+          {
+            "text": "爸爸",
+            "pause_ms": 900
+          },
+          {
+            "text": "妈妈",
+            "pause_ms": 900
+          },
+          {
+            "text": "父母",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你家有几口人？"
+          },
+          {
+            "speaker": "B",
+            "text": "我家有四口人。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “家”?",
+        "options": [
+          "casa/família",
+          "criança/filho",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "家 (Jiā) significa casa/família."
+      },
+      "writing_task": "Copie 家 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m04l02",
+      "module_id": "m04",
+      "module": "Família e pessoas",
+      "lesson_number": 2,
+      "title": "Irmãos e parentes",
+      "objective": "Aprender e utilizar o vocabulário de irmãos e parentes em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "哥哥",
+          "pinyin": "Gēge",
+          "pt": "irmão mais velho"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "Dìdi",
+          "pt": "irmão mais novo"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "Jiějie",
+          "pt": "irmã mais velha"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "Mèimei",
+          "pt": "irmã mais nova"
+        },
+        {
+          "hanzi": "家人",
+          "pinyin": "Jiārén",
+          "pt": "familiares"
+        }
+      ],
+      "explanation_pt": "O mandarim diferencia irmão/irmã mais velho(a) e mais novo(a).",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这是你哥哥吗？",
+          "pinyin": "Zhè shì nǐ gēge ma?",
+          "pt": "Este é seu irmão mais velho?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不是，这是我弟弟。",
+          "pinyin": "Bú shì, zhè shì wǒ dìdi.",
+          "pt": "Não, este é meu irmão mais novo."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "哥哥",
+            "pause_ms": 900
+          },
+          {
+            "text": "弟弟",
+            "pause_ms": 900
+          },
+          {
+            "text": "姐姐",
+            "pause_ms": 900
+          },
+          {
+            "text": "妹妹",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "这是你哥哥吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "不是，这是我弟弟。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “哥哥”?",
+        "options": [
+          "irmão mais velho",
+          "familiares",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "哥哥 (Gēge) significa irmão mais velho."
+      },
+      "writing_task": "Copie 哥哥 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m04l03",
+      "module_id": "m04",
+      "module": "Família e pessoas",
+      "lesson_number": 3,
+      "title": "Possessivos com 的",
+      "objective": "Aprender e utilizar o vocabulário de possessivos com 的 em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "的",
+          "pinyin": "De",
+          "pt": "partícula possessiva"
+        },
+        {
+          "hanzi": "我的",
+          "pinyin": "Wǒ de",
+          "pt": "meu/minha"
+        },
+        {
+          "hanzi": "你的",
+          "pinyin": "Nǐ de",
+          "pt": "seu/sua"
+        },
+        {
+          "hanzi": "他的",
+          "pinyin": "Tā de",
+          "pt": "dele"
+        }
+      ],
+      "explanation_pt": "的 liga possuidor e objeto: 我的书 = meu livro.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这是你的书吗？",
+          "pinyin": "Zhè shì nǐ de shū ma?",
+          "pt": "Este é seu livro?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是，这是我的书。",
+          "pinyin": "Shì, zhè shì wǒ de shū.",
+          "pt": "Sim, este é meu livro."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "的",
+            "pause_ms": 900
+          },
+          {
+            "text": "我的",
+            "pause_ms": 900
+          },
+          {
+            "text": "你的",
+            "pause_ms": 900
+          },
+          {
+            "text": "他的",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "这是你的书吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "是，这是我的书。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “的”?",
+        "options": [
+          "partícula possessiva",
+          "dele",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "的 (De) significa partícula possessiva."
+      },
+      "writing_task": "Copie 的 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m04l04",
+      "module_id": "m04",
+      "module": "Família e pessoas",
+      "lesson_number": 4,
+      "title": "Descrever pessoas",
+      "objective": "Aprender e utilizar o vocabulário de descrever pessoas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "高",
+          "pinyin": "Gāo",
+          "pt": "alto"
+        },
+        {
+          "hanzi": "矮",
+          "pinyin": "Ǎi",
+          "pt": "baixo"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "Piàoliang",
+          "pt": "bonito(a)"
+        },
+        {
+          "hanzi": "可爱",
+          "pinyin": "Kěài",
+          "pt": "fofo(a)"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "Hěn",
+          "pt": "muito"
+        }
+      ],
+      "explanation_pt": "很 frequentemente liga adjetivo ao sujeito: 她很漂亮 = Ela é bonita.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "她漂亮吗？",
+          "pinyin": "Tā piàoliang ma?",
+          "pt": "Ela é bonita?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "她很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "pt": "Ela é muito bonita."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "高",
+            "pause_ms": 900
+          },
+          {
+            "text": "矮",
+            "pause_ms": 900
+          },
+          {
+            "text": "漂亮",
+            "pause_ms": 900
+          },
+          {
+            "text": "可爱",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "她漂亮吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "她很漂亮。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “高”?",
+        "options": [
+          "alto",
+          "muito",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "高 (Gāo) significa alto."
+      },
+      "writing_task": "Copie 高 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m04l05",
+      "module_id": "m04",
+      "module": "Família e pessoas",
+      "lesson_number": 5,
+      "title": "Quantidades de pessoas",
+      "objective": "Aprender e utilizar o vocabulário de quantidades de pessoas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "个",
+          "pinyin": "Gè",
+          "pt": "classificador geral"
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "Kǒu",
+          "pt": "classificador de membros da família"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "Yǒu",
+          "pt": "ter/haver"
+        },
+        {
+          "hanzi": "几口人",
+          "pinyin": "Jǐ kǒu rén",
+          "pt": "quantas pessoas na família?"
+        }
+      ],
+      "explanation_pt": "Classificadores aparecem entre número e substantivo: 三个人 = três pessoas.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你家有几个人？",
+          "pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+          "pt": "Quantas pessoas há na sua casa?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "五个人。",
+          "pinyin": "Wǔ ge rén.",
+          "pt": "Cinco pessoas."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "个",
+            "pause_ms": 900
+          },
+          {
+            "text": "口",
+            "pause_ms": 900
+          },
+          {
+            "text": "有",
+            "pause_ms": 900
+          },
+          {
+            "text": "几口人",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你家有几个人？"
+          },
+          {
+            "speaker": "B",
+            "text": "五个人。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “个”?",
+        "options": [
+          "classificador geral",
+          "quantas pessoas na família?",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "个 (Gè) significa classificador geral."
+      },
+      "writing_task": "Copie 个 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m05l01",
+      "module_id": "m05",
+      "module": "Alimentação e restaurantes",
+      "lesson_number": 1,
+      "title": "Comidas básicas",
+      "objective": "Aprender e utilizar o vocabulário de comidas básicas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "Mǐfàn",
+          "pt": "arroz cozido"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "Miàntiáo",
+          "pt": "macarrão"
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "Jiǎozi",
+          "pt": "guioza"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "Cài",
+          "pt": "prato/verdura"
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "Ròu",
+          "pt": "carne"
+        }
+      ],
+      "explanation_pt": "菜 pode significar verdura ou prato/comida, conforme o contexto.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "pt": "O que você quer comer?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想吃饺子。",
+          "pinyin": "Wǒ xiǎng chī jiǎozi.",
+          "pt": "Quero comer guioza."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "米饭",
+            "pause_ms": 900
+          },
+          {
+            "text": "面条",
+            "pause_ms": 900
+          },
+          {
+            "text": "饺子",
+            "pause_ms": 900
+          },
+          {
+            "text": "菜",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你想吃什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我想吃饺子。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “米饭”?",
+        "options": [
+          "arroz cozido",
+          "carne",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "米饭 (Mǐfàn) significa arroz cozido."
+      },
+      "writing_task": "Copie 米饭 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m05l02",
+      "module_id": "m05",
+      "module": "Alimentação e restaurantes",
+      "lesson_number": 2,
+      "title": "Bebidas",
+      "objective": "Aprender e utilizar o vocabulário de bebidas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "水",
+          "pinyin": "Shuǐ",
+          "pt": "água"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "Chá",
+          "pt": "chá"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "Kāfēi",
+          "pt": "café"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "Niúnǎi",
+          "pt": "leite"
+        },
+        {
+          "hanzi": "果汁",
+          "pinyin": "Guǒzhī",
+          "pt": "suco"
+        }
+      ],
+      "explanation_pt": "Uma forma simples de pedir água: 我要水。Wǒ yào shuǐ.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你喝什么？",
+          "pinyin": "Nǐ hē shénme?",
+          "pt": "O que você vai beber?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "请给我一杯茶。",
+          "pinyin": "Qǐng gěi wǒ yì bēi chá.",
+          "pt": "Por favor, me dê uma xícara de chá."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "水",
+            "pause_ms": 900
+          },
+          {
+            "text": "茶",
+            "pause_ms": 900
+          },
+          {
+            "text": "咖啡",
+            "pause_ms": 900
+          },
+          {
+            "text": "牛奶",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你喝什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "请给我一杯茶。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “水”?",
+        "options": [
+          "água",
+          "suco",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "水 (Shuǐ) significa água."
+      },
+      "writing_task": "Copie 水 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m05l03",
+      "module_id": "m05",
+      "module": "Alimentação e restaurantes",
+      "lesson_number": 3,
+      "title": "Pedir no restaurante",
+      "objective": "Aprender e utilizar o vocabulário de pedir no restaurante em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "菜单",
+          "pinyin": "Càidān",
+          "pt": "cardápio"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "Fúwùyuán",
+          "pt": "garçom/atendente"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "Qǐng",
+          "pt": "por favor"
+        },
+        {
+          "hanzi": "我要",
+          "pinyin": "Wǒ yào",
+          "pt": "eu quero"
+        },
+        {
+          "hanzi": "买单",
+          "pinyin": "Mǎidān",
+          "pt": "fechar a conta"
+        }
+      ],
+      "explanation_pt": "请给我菜单。Qǐng gěi wǒ càidān. = Por favor, me dê o cardápio.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请给我菜单。",
+          "pinyin": "Qǐng gěi wǒ càidān.",
+          "pt": "Por favor, me dê o cardápio."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。",
+          "pinyin": "Hǎo de.",
+          "pt": "Claro."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "菜单",
+            "pause_ms": 900
+          },
+          {
+            "text": "服务员",
+            "pause_ms": 900
+          },
+          {
+            "text": "请",
+            "pause_ms": 900
+          },
+          {
+            "text": "我要",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "请给我菜单。"
+          },
+          {
+            "speaker": "B",
+            "text": "好的。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “菜单”?",
+        "options": [
+          "cardápio",
+          "fechar a conta",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "菜单 (Càidān) significa cardápio."
+      },
+      "writing_task": "Copie 菜单 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m05l04",
+      "module_id": "m05",
+      "module": "Alimentação e restaurantes",
+      "lesson_number": 4,
+      "title": "Gostos e restrições",
+      "objective": "Aprender e utilizar o vocabulário de gostos e restrições em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "喜欢",
+          "pinyin": "Xǐhuan",
+          "pt": "gostar"
+        },
+        {
+          "hanzi": "不喜欢",
+          "pinyin": "Bù xǐhuan",
+          "pt": "não gostar"
+        },
+        {
+          "hanzi": "辣",
+          "pinyin": "Là",
+          "pt": "picante"
+        },
+        {
+          "hanzi": "不吃",
+          "pinyin": "Bù chī",
+          "pt": "não comer"
+        },
+        {
+          "hanzi": "素食",
+          "pinyin": "Sùshí",
+          "pt": "vegetariano"
+        }
+      ],
+      "explanation_pt": "不吃辣 (bù chī là) = Não como comida apimentada.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你吃辣吗？",
+          "pinyin": "Nǐ chī là ma?",
+          "pt": "Você come comida apimentada?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我不吃辣。",
+          "pinyin": "Wǒ bù chī là.",
+          "pt": "Não como comida apimentada."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "喜欢",
+            "pause_ms": 900
+          },
+          {
+            "text": "不喜欢",
+            "pause_ms": 900
+          },
+          {
+            "text": "辣",
+            "pause_ms": 900
+          },
+          {
+            "text": "不吃",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你吃辣吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我不吃辣。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “喜欢”?",
+        "options": [
+          "gostar",
+          "vegetariano",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "喜欢 (Xǐhuan) significa gostar."
+      },
+      "writing_task": "Copie 喜欢 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m05l05",
+      "module_id": "m05",
+      "module": "Alimentação e restaurantes",
+      "lesson_number": 5,
+      "title": "Contar itens e pagar",
+      "objective": "Aprender e utilizar o vocabulário de contar itens e pagar em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "个",
+          "pinyin": "Gè",
+          "pt": "classificador geral"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "Bēi",
+          "pt": "copo/xícara"
+        },
+        {
+          "hanzi": "碗",
+          "pinyin": "Wǎn",
+          "pt": "tigela"
+        },
+        {
+          "hanzi": "多少钱",
+          "pinyin": "Duōshao qián",
+          "pt": "quanto custa?"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "Kuài",
+          "pt": "yuan (coloquial)"
+        }
+      ],
+      "explanation_pt": "两杯茶 = dois copos/xícaras de chá. O classificador depende do objeto.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "多少钱？",
+          "pinyin": "Duōshao qián?",
+          "pt": "Quanto custa?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "三十块。",
+          "pinyin": "Sānshí kuài.",
+          "pt": "Trinta yuans."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "个",
+            "pause_ms": 900
+          },
+          {
+            "text": "杯",
+            "pause_ms": 900
+          },
+          {
+            "text": "碗",
+            "pause_ms": 900
+          },
+          {
+            "text": "多少钱",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "多少钱？"
+          },
+          {
+            "speaker": "B",
+            "text": "三十块。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “个”?",
+        "options": [
+          "classificador geral",
+          "yuan (coloquial)",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "个 (Gè) significa classificador geral."
+      },
+      "writing_task": "Copie 个 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m06l01",
+      "module_id": "m06",
+      "module": "Lugares e direções",
+      "lesson_number": 1,
+      "title": "Lugares da cidade",
+      "objective": "Aprender e utilizar o vocabulário de lugares da cidade em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "学校",
+          "pinyin": "Xuéxiào",
+          "pt": "escola"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "Yīyuàn",
+          "pt": "hospital"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "Yínháng",
+          "pt": "banco"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "Shāngdiàn",
+          "pt": "loja"
+        },
+        {
+          "hanzi": "车站",
+          "pinyin": "Chēzhàn",
+          "pt": "estação"
+        }
+      ],
+      "explanation_pt": "Para perguntar onde fica: …在哪里？(... zài nǎlǐ?)",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "银行在哪里？",
+          "pinyin": "Yínháng zài nǎlǐ?",
+          "pt": "Onde fica o banco?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在学校旁边。",
+          "pinyin": "Zài xuéxiào pángbiān.",
+          "pt": "Fica ao lado da escola."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "学校",
+            "pause_ms": 900
+          },
+          {
+            "text": "医院",
+            "pause_ms": 900
+          },
+          {
+            "text": "银行",
+            "pause_ms": 900
+          },
+          {
+            "text": "商店",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "银行在哪里？"
+          },
+          {
+            "speaker": "B",
+            "text": "在学校旁边。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “学校”?",
+        "options": [
+          "escola",
+          "estação",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "学校 (Xuéxiào) significa escola."
+      },
+      "writing_task": "Copie 学校 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m06l02",
+      "module_id": "m06",
+      "module": "Lugares e direções",
+      "lesson_number": 2,
+      "title": "Onde fica?",
+      "objective": "Aprender e utilizar o vocabulário de onde fica? em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "在",
+          "pinyin": "Zài",
+          "pt": "estar em"
+        },
+        {
+          "hanzi": "哪里",
+          "pinyin": "Nǎlǐ",
+          "pt": "onde"
+        },
+        {
+          "hanzi": "这里",
+          "pinyin": "Zhèlǐ",
+          "pt": "aqui"
+        },
+        {
+          "hanzi": "那里",
+          "pinyin": "Nàlǐ",
+          "pt": "ali/lá"
+        },
+        {
+          "hanzi": "附近",
+          "pinyin": "Fùjìn",
+          "pt": "perto"
+        }
+      ],
+      "explanation_pt": "洗手间在哪里？Xǐshǒujiān zài nǎlǐ? = Onde fica o banheiro?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "洗手间在哪里？",
+          "pinyin": "Xǐshǒujiān zài nǎlǐ?",
+          "pt": "Onde fica o banheiro?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在那边。",
+          "pinyin": "Zài nàbiān.",
+          "pt": "Fica ali."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "在",
+            "pause_ms": 900
+          },
+          {
+            "text": "哪里",
+            "pause_ms": 900
+          },
+          {
+            "text": "这里",
+            "pause_ms": 900
+          },
+          {
+            "text": "那里",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "洗手间在哪里？"
+          },
+          {
+            "speaker": "B",
+            "text": "在那边。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “在”?",
+        "options": [
+          "estar em",
+          "perto",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "在 (Zài) significa estar em."
+      },
+      "writing_task": "Copie 在 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m06l03",
+      "module_id": "m06",
+      "module": "Lugares e direções",
+      "lesson_number": 3,
+      "title": "Direções",
+      "objective": "Aprender e utilizar o vocabulário de direções em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "左边",
+          "pinyin": "Zuǒbian",
+          "pt": "lado esquerdo"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "Yòubian",
+          "pt": "lado direito"
+        },
+        {
+          "hanzi": "前面",
+          "pinyin": "Qiánmiàn",
+          "pt": "à frente"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "Hòumiàn",
+          "pt": "atrás"
+        },
+        {
+          "hanzi": "一直走",
+          "pinyin": "Yìzhí zǒu",
+          "pt": "siga em frente"
+        }
+      ],
+      "explanation_pt": "边 (bian) forma expressões de posição, como 左边 e 右边.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "怎么去地铁站？",
+          "pinyin": "Zěnme qù dìtiě zhàn?",
+          "pt": "Como chego à estação de metrô?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一直走，然后向右。",
+          "pinyin": "Yìzhí zǒu, ránhòu xiàng yòu.",
+          "pt": "Siga em frente e depois vire à direita."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "左边",
+            "pause_ms": 900
+          },
+          {
+            "text": "右边",
+            "pause_ms": 900
+          },
+          {
+            "text": "前面",
+            "pause_ms": 900
+          },
+          {
+            "text": "后面",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "怎么去地铁站？"
+          },
+          {
+            "speaker": "B",
+            "text": "一直走，然后向右。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “左边”?",
+        "options": [
+          "lado esquerdo",
+          "siga em frente",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "左边 (Zuǒbian) significa lado esquerdo."
+      },
+      "writing_task": "Copie 左边 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m06l04",
+      "module_id": "m06",
+      "module": "Lugares e direções",
+      "lesson_number": 4,
+      "title": "Transportes",
+      "objective": "Aprender e utilizar o vocabulário de transportes em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "地铁",
+          "pinyin": "Dìtiě",
+          "pt": "metrô"
+        },
+        {
+          "hanzi": "公交车",
+          "pinyin": "Gōngjiāochē",
+          "pt": "ônibus"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "Chūzūchē",
+          "pt": "táxi"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "Huǒchē",
+          "pt": "trem"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "Fēijī",
+          "pt": "avião"
+        }
+      ],
+      "explanation_pt": "我坐地铁。Wǒ zuò dìtiě. = Vou de metrô.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你坐什么车？",
+          "pinyin": "Nǐ zuò shénme chē?",
+          "pt": "Que transporte você pega?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我坐公交车。",
+          "pinyin": "Wǒ zuò gōngjiāochē.",
+          "pt": "Vou de ônibus."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "地铁",
+            "pause_ms": 900
+          },
+          {
+            "text": "公交车",
+            "pause_ms": 900
+          },
+          {
+            "text": "出租车",
+            "pause_ms": 900
+          },
+          {
+            "text": "火车",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你坐什么车？"
+          },
+          {
+            "speaker": "B",
+            "text": "我坐公交车。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “地铁”?",
+        "options": [
+          "metrô",
+          "avião",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "地铁 (Dìtiě) significa metrô."
+      },
+      "writing_task": "Copie 地铁 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m06l05",
+      "module_id": "m06",
+      "module": "Lugares e direções",
+      "lesson_number": 5,
+      "title": "Pedir ajuda",
+      "objective": "Aprender e utilizar o vocabulário de pedir ajuda em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "请问",
+          "pinyin": "Qǐngwèn",
+          "pt": "com licença/gostaria de perguntar"
+        },
+        {
+          "hanzi": "怎么走",
+          "pinyin": "Zěnme zǒu",
+          "pt": "como chegar/ir"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "Yuǎn",
+          "pt": "longe"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "Jìn",
+          "pt": "perto"
+        },
+        {
+          "hanzi": "谢谢你",
+          "pinyin": "Xièxie nǐ",
+          "pt": "obrigado a você"
+        }
+      ],
+      "explanation_pt": "请问，地铁站怎么走？= Com licença, como chego à estação de metrô?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请问，车站远吗？",
+          "pinyin": "Qǐngwèn, chēzhàn yuǎn ma?",
+          "pt": "Com licença, a estação é longe?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不远，很近。",
+          "pinyin": "Bù yuǎn, hěn jìn.",
+          "pt": "Não é longe, é perto."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "请问",
+            "pause_ms": 900
+          },
+          {
+            "text": "怎么走",
+            "pause_ms": 900
+          },
+          {
+            "text": "远",
+            "pause_ms": 900
+          },
+          {
+            "text": "近",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "请问，车站远吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "不远，很近。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “请问”?",
+        "options": [
+          "com licença/gostaria de perguntar",
+          "obrigado a você",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "请问 (Qǐngwèn) significa com licença/gostaria de perguntar."
+      },
+      "writing_task": "Copie 请问 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m07l01",
+      "module_id": "m07",
+      "module": "Compras e dinheiro",
+      "lesson_number": 1,
+      "title": "Produtos e lojas",
+      "objective": "Aprender e utilizar o vocabulário de produtos e lojas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "商店",
+          "pinyin": "Shāngdiàn",
+          "pt": "loja"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "Yīfu",
+          "pt": "roupa"
+        },
+        {
+          "hanzi": "鞋",
+          "pinyin": "Xié",
+          "pt": "sapato"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "Shǒujī",
+          "pt": "celular"
+        },
+        {
+          "hanzi": "这个",
+          "pinyin": "Zhège",
+          "pt": "este aqui"
+        }
+      ],
+      "explanation_pt": "这个 é uma forma comum de apontar para um item próximo.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你想买什么？",
+          "pinyin": "Nǐ xiǎng mǎi shénme?",
+          "pt": "O que você quer comprar?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想买手机。",
+          "pinyin": "Wǒ xiǎng mǎi shǒujī.",
+          "pt": "Quero comprar um celular."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "商店",
+            "pause_ms": 900
+          },
+          {
+            "text": "衣服",
+            "pause_ms": 900
+          },
+          {
+            "text": "鞋",
+            "pause_ms": 900
+          },
+          {
+            "text": "手机",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你想买什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我想买手机。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “商店”?",
+        "options": [
+          "loja",
+          "este aqui",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "商店 (Shāngdiàn) significa loja."
+      },
+      "writing_task": "Copie 商店 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m07l02",
+      "module_id": "m07",
+      "module": "Compras e dinheiro",
+      "lesson_number": 2,
+      "title": "Perguntar preços",
+      "objective": "Aprender e utilizar o vocabulário de perguntar preços em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "多少",
+          "pinyin": "Duōshao",
+          "pt": "quanto"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "Qián",
+          "pt": "dinheiro"
+        },
+        {
+          "hanzi": "多少钱",
+          "pinyin": "Duōshao qián",
+          "pt": "quanto custa?"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "Guì",
+          "pt": "caro"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "Piányi",
+          "pt": "barato"
+        }
+      ],
+      "explanation_pt": "这个多少钱？Zhège duōshao qián? = Quanto custa este?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "pt": "Quanto custa este?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一百块。",
+          "pinyin": "Yì bǎi kuài.",
+          "pt": "Cem yuans."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "多少",
+            "pause_ms": 900
+          },
+          {
+            "text": "钱",
+            "pause_ms": 900
+          },
+          {
+            "text": "多少钱",
+            "pause_ms": 900
+          },
+          {
+            "text": "贵",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "这个多少钱？"
+          },
+          {
+            "speaker": "B",
+            "text": "一百块。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “多少”?",
+        "options": [
+          "quanto",
+          "barato",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "多少 (Duōshao) significa quanto."
+      },
+      "writing_task": "Copie 多少 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m07l03",
+      "module_id": "m07",
+      "module": "Compras e dinheiro",
+      "lesson_number": 3,
+      "title": "Moeda e números maiores",
+      "objective": "Aprender e utilizar o vocabulário de moeda e números maiores em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "人民币",
+          "pinyin": "Rénmínbì",
+          "pt": "renminbi"
+        },
+        {
+          "hanzi": "元",
+          "pinyin": "Yuán",
+          "pt": "yuan"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "Kuài",
+          "pt": "yuan, coloquial"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "Máo",
+          "pt": "décimo de yuan"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "Bǎi",
+          "pt": "cem"
+        }
+      ],
+      "explanation_pt": "元 é mais formal; 块 é comum na fala cotidiana.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "太贵了！",
+          "pinyin": "Tài guì le!",
+          "pt": "Está caro demais!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我可以便宜一点。",
+          "pinyin": "Wǒ kěyǐ piányi yìdiǎn.",
+          "pt": "Posso fazer um pouco mais barato."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "人民币",
+            "pause_ms": 900
+          },
+          {
+            "text": "元",
+            "pause_ms": 900
+          },
+          {
+            "text": "块",
+            "pause_ms": 900
+          },
+          {
+            "text": "毛",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "太贵了！"
+          },
+          {
+            "speaker": "B",
+            "text": "我可以便宜一点。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “人民币”?",
+        "options": [
+          "renminbi",
+          "cem",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "人民币 (Rénmínbì) significa renminbi."
+      },
+      "writing_task": "Copie 人民币 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m07l04",
+      "module_id": "m07",
+      "module": "Compras e dinheiro",
+      "lesson_number": 4,
+      "title": "Tamanhos e cores",
+      "objective": "Aprender e utilizar o vocabulário de tamanhos e cores em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "大",
+          "pinyin": "Dà",
+          "pt": "grande"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "Xiǎo",
+          "pt": "pequeno"
+        },
+        {
+          "hanzi": "红色",
+          "pinyin": "Hóngsè",
+          "pt": "vermelho"
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "Báisè",
+          "pt": "branco"
+        },
+        {
+          "hanzi": "黑色",
+          "pinyin": "Hēisè",
+          "pt": "preto"
+        }
+      ],
+      "explanation_pt": "A cor pode vir depois do substantivo: 红色的衣服 = roupa vermelha.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你喜欢红色吗？",
+          "pinyin": "Nǐ xǐhuan hóngsè ma?",
+          "pt": "Você gosta de vermelho?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我喜欢黑色。",
+          "pinyin": "Wǒ xǐhuan hēisè.",
+          "pt": "Gosto de preto."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "大",
+            "pause_ms": 900
+          },
+          {
+            "text": "小",
+            "pause_ms": 900
+          },
+          {
+            "text": "红色",
+            "pause_ms": 900
+          },
+          {
+            "text": "白色",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你喜欢红色吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我喜欢黑色。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “大”?",
+        "options": [
+          "grande",
+          "preto",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "大 (Dà) significa grande."
+      },
+      "writing_task": "Copie 大 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m07l05",
+      "module_id": "m07",
+      "module": "Compras e dinheiro",
+      "lesson_number": 5,
+      "title": "Negociar e decidir",
+      "objective": "Aprender e utilizar o vocabulário de negociar e decidir em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "可以",
+          "pinyin": "Kěyǐ",
+          "pt": "poder/ser possível"
+        },
+        {
+          "hanzi": "太…了",
+          "pinyin": "Tài…le",
+          "pt": "demais/muito"
+        },
+        {
+          "hanzi": "便宜一点",
+          "pinyin": "Piányi yìdiǎn",
+          "pt": "um pouco mais barato"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "Yào",
+          "pt": "querer"
+        },
+        {
+          "hanzi": "不要",
+          "pinyin": "Bú yào",
+          "pt": "não querer"
+        }
+      ],
+      "explanation_pt": "太贵了！Tài guì le! = Está caro demais!",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你要这个吗？",
+          "pinyin": "Nǐ yào zhège ma?",
+          "pt": "Você quer este?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不要，谢谢。",
+          "pinyin": "Bú yào, xièxie.",
+          "pt": "Não quero, obrigado(a)."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "可以",
+            "pause_ms": 900
+          },
+          {
+            "text": "太…了",
+            "pause_ms": 900
+          },
+          {
+            "text": "便宜一点",
+            "pause_ms": 900
+          },
+          {
+            "text": "要",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你要这个吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "不要，谢谢。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “可以”?",
+        "options": [
+          "poder/ser possível",
+          "não querer",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "可以 (Kěyǐ) significa poder/ser possível."
+      },
+      "writing_task": "Copie 可以 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m08l01",
+      "module_id": "m08",
+      "module": "Rotina e cotidiano",
+      "lesson_number": 1,
+      "title": "Verbos do dia a dia",
+      "objective": "Aprender e utilizar o vocabulário de verbos do dia a dia em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "起床",
+          "pinyin": "Qǐchuáng",
+          "pt": "levantar-se"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "Chī",
+          "pt": "comer"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "Hē",
+          "pt": "beber"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "Gōngzuò",
+          "pt": "trabalhar"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "Shuìjiào",
+          "pt": "dormir"
+        }
+      ],
+      "explanation_pt": "O verbo não muda conforme a pessoa: 我工作 / 他工作.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你几点起床？",
+          "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+          "pt": "Que horas você acorda?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我七点起床。",
+          "pinyin": "Wǒ qī diǎn qǐchuáng.",
+          "pt": "Acordo às sete."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "起床",
+            "pause_ms": 900
+          },
+          {
+            "text": "吃",
+            "pause_ms": 900
+          },
+          {
+            "text": "喝",
+            "pause_ms": 900
+          },
+          {
+            "text": "工作",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你几点起床？"
+          },
+          {
+            "speaker": "B",
+            "text": "我七点起床。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “起床”?",
+        "options": [
+          "levantar-se",
+          "dormir",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "起床 (Qǐchuáng) significa levantar-se."
+      },
+      "writing_task": "Copie 起床 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m08l02",
+      "module_id": "m08",
+      "module": "Rotina e cotidiano",
+      "lesson_number": 2,
+      "title": "Rotina e horários",
+      "objective": "Aprender e utilizar o vocabulário de rotina e horários em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "每天",
+          "pinyin": "Měitiān",
+          "pt": "todos os dias"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "Zǎoshang",
+          "pt": "manhã"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "Zhōngwǔ",
+          "pt": "meio-dia"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "Wǎnshang",
+          "pt": "noite"
+        },
+        {
+          "hanzi": "然后",
+          "pinyin": "Ránhòu",
+          "pt": "depois/então"
+        }
+      ],
+      "explanation_pt": "Expressões de tempo geralmente aparecem antes do verbo.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你早上做什么？",
+          "pinyin": "Nǐ zǎoshang zuò shénme?",
+          "pt": "O que você faz de manhã?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我吃早饭，然后工作。",
+          "pinyin": "Wǒ chī zǎofàn, ránhòu gōngzuò.",
+          "pt": "Tomo café da manhã e depois trabalho."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "每天",
+            "pause_ms": 900
+          },
+          {
+            "text": "早上",
+            "pause_ms": 900
+          },
+          {
+            "text": "中午",
+            "pause_ms": 900
+          },
+          {
+            "text": "晚上",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你早上做什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我吃早饭，然后工作。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “每天”?",
+        "options": [
+          "todos os dias",
+          "depois/então",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "每天 (Měitiān) significa todos os dias."
+      },
+      "writing_task": "Copie 每天 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m08l03",
+      "module_id": "m08",
+      "module": "Rotina e cotidiano",
+      "lesson_number": 3,
+      "title": "Gostos e lazer",
+      "objective": "Aprender e utilizar o vocabulário de gostos e lazer em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "看书",
+          "pinyin": "Kàn shū",
+          "pt": "ler"
+        },
+        {
+          "hanzi": "看电影",
+          "pinyin": "Kàn diànyǐng",
+          "pt": "assistir a filmes"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "Yùndòng",
+          "pt": "praticar esportes"
+        },
+        {
+          "hanzi": "听音乐",
+          "pinyin": "Tīng yīnyuè",
+          "pt": "ouvir música"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "Xǐhuan",
+          "pt": "gostar"
+        }
+      ],
+      "explanation_pt": "我喜欢听音乐。Wǒ xǐhuan tīng yīnyuè. = Gosto de ouvir música.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你喜欢看电影吗？",
+          "pinyin": "Nǐ xǐhuan kàn diànyǐng ma?",
+          "pt": "Você gosta de assistir a filmes?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "喜欢，我也喜欢看书。",
+          "pinyin": "Xǐhuan, wǒ yě xǐhuan kàn shū.",
+          "pt": "Sim, também gosto de ler."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "看书",
+            "pause_ms": 900
+          },
+          {
+            "text": "看电影",
+            "pause_ms": 900
+          },
+          {
+            "text": "运动",
+            "pause_ms": 900
+          },
+          {
+            "text": "听音乐",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你喜欢看电影吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "喜欢，我也喜欢看书。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “看书”?",
+        "options": [
+          "ler",
+          "gostar",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "看书 (Kàn shū) significa ler."
+      },
+      "writing_task": "Copie 看书 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m08l04",
+      "module_id": "m08",
+      "module": "Rotina e cotidiano",
+      "lesson_number": 4,
+      "title": "Frequência",
+      "objective": "Aprender e utilizar o vocabulário de frequência em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "常常",
+          "pinyin": "Chángcháng",
+          "pt": "frequentemente"
+        },
+        {
+          "hanzi": "有时候",
+          "pinyin": "Yǒu shíhou",
+          "pt": "às vezes"
+        },
+        {
+          "hanzi": "每天",
+          "pinyin": "Měitiān",
+          "pt": "todos os dias"
+        },
+        {
+          "hanzi": "从来不",
+          "pinyin": "Cónglái bù",
+          "pt": "nunca"
+        },
+        {
+          "hanzi": "周末",
+          "pinyin": "Zhōumò",
+          "pt": "fim de semana"
+        }
+      ],
+      "explanation_pt": "常常 e 有时候 normalmente vêm antes do verbo.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你常常运动吗？",
+          "pinyin": "Nǐ chángcháng yùndòng ma?",
+          "pt": "Você pratica esportes frequentemente?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我有时候运动。",
+          "pinyin": "Wǒ yǒu shíhou yùndòng.",
+          "pt": "Às vezes pratico esportes."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "常常",
+            "pause_ms": 900
+          },
+          {
+            "text": "有时候",
+            "pause_ms": 900
+          },
+          {
+            "text": "每天",
+            "pause_ms": 900
+          },
+          {
+            "text": "从来不",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你常常运动吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我有时候运动。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “常常”?",
+        "options": [
+          "frequentemente",
+          "fim de semana",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "常常 (Chángcháng) significa frequentemente."
+      },
+      "writing_task": "Copie 常常 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m08l05",
+      "module_id": "m08",
+      "module": "Rotina e cotidiano",
+      "lesson_number": 5,
+      "title": "Negação e passado básico",
+      "objective": "Aprender e utilizar o vocabulário de negação e passado básico em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "不",
+          "pinyin": "Bù",
+          "pt": "não – hábitos/futuro"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "Méi",
+          "pt": "não – ocorrência/ter"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "Zuótiān",
+          "pt": "ontem"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "Jīntiān",
+          "pt": "hoje"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "Le",
+          "pt": "partícula de mudança/conclusão"
+        }
+      ],
+      "explanation_pt": "不 e 没 não são intercambiáveis. 没有/没 é comum para negar ações ocorridas.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你昨天工作了吗？",
+          "pinyin": "Nǐ zuótiān gōngzuò le ma?",
+          "pt": "Você trabalhou ontem?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没有，我昨天休息。",
+          "pinyin": "Méiyǒu, wǒ zuótiān xiūxi.",
+          "pt": "Não, ontem descansei."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "不",
+            "pause_ms": 900
+          },
+          {
+            "text": "没",
+            "pause_ms": 900
+          },
+          {
+            "text": "昨天",
+            "pause_ms": 900
+          },
+          {
+            "text": "今天",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你昨天工作了吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "没有，我昨天休息。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “不”?",
+        "options": [
+          "não – hábitos/futuro",
+          "partícula de mudança/conclusão",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "不 (Bù) significa não – hábitos/futuro."
+      },
+      "writing_task": "Copie 不 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m09l01",
+      "module_id": "m09",
+      "module": "Trabalho e negócios",
+      "lesson_number": 1,
+      "title": "Profissões",
+      "objective": "Aprender e utilizar o vocabulário de profissões em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "工作",
+          "pinyin": "Gōngzuò",
+          "pt": "trabalho/trabalhar"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "Lǎoshī",
+          "pt": "professor(a)"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "Yīshēng",
+          "pt": "médico(a)"
+        },
+        {
+          "hanzi": "工程师",
+          "pinyin": "Gōngchéngshī",
+          "pt": "engenheiro(a)"
+        },
+        {
+          "hanzi": "经理",
+          "pinyin": "Jīnglǐ",
+          "pt": "gerente"
+        }
+      ],
+      "explanation_pt": "我是工程师。Wǒ shì gōngchéngshī. = Sou engenheiro(a).",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你做什么工作？",
+          "pinyin": "Nǐ zuò shénme gōngzuò?",
+          "pt": "Com o que você trabalha?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我是工程师。",
+          "pinyin": "Wǒ shì gōngchéngshī.",
+          "pt": "Sou engenheiro(a)."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "工作",
+            "pause_ms": 900
+          },
+          {
+            "text": "老师",
+            "pause_ms": 900
+          },
+          {
+            "text": "医生",
+            "pause_ms": 900
+          },
+          {
+            "text": "工程师",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你做什么工作？"
+          },
+          {
+            "speaker": "B",
+            "text": "我是工程师。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “工作”?",
+        "options": [
+          "trabalho/trabalhar",
+          "gerente",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "工作 (Gōngzuò) significa trabalho/trabalhar."
+      },
+      "writing_task": "Copie 工作 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m09l02",
+      "module_id": "m09",
+      "module": "Trabalho e negócios",
+      "lesson_number": 2,
+      "title": "Empresa e colegas",
+      "objective": "Aprender e utilizar o vocabulário de empresa e colegas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "公司",
+          "pinyin": "Gōngsī",
+          "pt": "empresa"
+        },
+        {
+          "hanzi": "同事",
+          "pinyin": "Tóngshì",
+          "pt": "colega"
+        },
+        {
+          "hanzi": "老板",
+          "pinyin": "Lǎobǎn",
+          "pt": "chefe/dono"
+        },
+        {
+          "hanzi": "办公室",
+          "pinyin": "Bàngōngshì",
+          "pt": "escritório"
+        },
+        {
+          "hanzi": "团队",
+          "pinyin": "Tuánduì",
+          "pt": "equipe"
+        }
+      ],
+      "explanation_pt": "我在公司工作。Wǒ zài gōngsī gōngzuò. = Trabalho em uma empresa.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你在哪家公司工作？",
+          "pinyin": "Nǐ zài nǎ jiā gōngsī gōngzuò?",
+          "pt": "Em qual empresa você trabalha?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我在一家工厂工作。",
+          "pinyin": "Wǒ zài yì jiā gōngchǎng gōngzuò.",
+          "pt": "Trabalho em uma fábrica."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "公司",
+            "pause_ms": 900
+          },
+          {
+            "text": "同事",
+            "pause_ms": 900
+          },
+          {
+            "text": "老板",
+            "pause_ms": 900
+          },
+          {
+            "text": "办公室",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你在哪家公司工作？"
+          },
+          {
+            "speaker": "B",
+            "text": "我在一家工厂工作。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “公司”?",
+        "options": [
+          "empresa",
+          "equipe",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "公司 (Gōngsī) significa empresa."
+      },
+      "writing_task": "Copie 公司 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m09l03",
+      "module_id": "m09",
+      "module": "Trabalho e negócios",
+      "lesson_number": 3,
+      "title": "Apresentação profissional",
+      "objective": "Aprender e utilizar o vocabulário de apresentação profissional em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "负责",
+          "pinyin": "Fùzé",
+          "pt": "ser responsável por"
+        },
+        {
+          "hanzi": "部门",
+          "pinyin": "Bùmén",
+          "pt": "departamento"
+        },
+        {
+          "hanzi": "项目",
+          "pinyin": "Xiàngmù",
+          "pt": "projeto"
+        },
+        {
+          "hanzi": "经验",
+          "pinyin": "Jīngyàn",
+          "pt": "experiência"
+        },
+        {
+          "hanzi": "管理",
+          "pinyin": "Guǎnlǐ",
+          "pt": "gerenciar"
+        }
+      ],
+      "explanation_pt": "我负责这个项目。Wǒ fùzé zhège xiàngmù. = Sou responsável por este projeto.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你负责什么？",
+          "pinyin": "Nǐ fùzé shénme?",
+          "pt": "Pelo que você é responsável?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我负责这个项目。",
+          "pinyin": "Wǒ fùzé zhège xiàngmù.",
+          "pt": "Sou responsável por este projeto."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "负责",
+            "pause_ms": 900
+          },
+          {
+            "text": "部门",
+            "pause_ms": 900
+          },
+          {
+            "text": "项目",
+            "pause_ms": 900
+          },
+          {
+            "text": "经验",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你负责什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我负责这个项目。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “负责”?",
+        "options": [
+          "ser responsável por",
+          "gerenciar",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "负责 (Fùzé) significa ser responsável por."
+      },
+      "writing_task": "Copie 负责 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m09l04",
+      "module_id": "m09",
+      "module": "Trabalho e negócios",
+      "lesson_number": 4,
+      "title": "Reuniões e comunicação",
+      "objective": "Aprender e utilizar o vocabulário de reuniões e comunicação em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "会议",
+          "pinyin": "Huìyì",
+          "pt": "reunião"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "Kāishǐ",
+          "pt": "começar"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "Wèntí",
+          "pt": "pergunta/problema"
+        },
+        {
+          "hanzi": "讨论",
+          "pinyin": "Tǎolùn",
+          "pt": "discutir"
+        },
+        {
+          "hanzi": "明白",
+          "pinyin": "Míngbai",
+          "pt": "entender"
+        }
+      ],
+      "explanation_pt": "我们开始开会吧。Wǒmen kāishǐ kāihuì ba. = Vamos começar a reunião.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "会议几点开始？",
+          "pinyin": "Huìyì jǐ diǎn kāishǐ?",
+          "pt": "A que horas começa a reunião?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "上午九点。",
+          "pinyin": "Shàngwǔ jiǔ diǎn.",
+          "pt": "Às nove da manhã."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "会议",
+            "pause_ms": 900
+          },
+          {
+            "text": "开始",
+            "pause_ms": 900
+          },
+          {
+            "text": "问题",
+            "pause_ms": 900
+          },
+          {
+            "text": "讨论",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "会议几点开始？"
+          },
+          {
+            "speaker": "B",
+            "text": "上午九点。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “会议”?",
+        "options": [
+          "reunião",
+          "entender",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "会议 (Huìyì) significa reunião."
+      },
+      "writing_task": "Copie 会议 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m09l05",
+      "module_id": "m09",
+      "module": "Trabalho e negócios",
+      "lesson_number": 5,
+      "title": "Números e resultados",
+      "objective": "Aprender e utilizar o vocabulário de números e resultados em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "数量",
+          "pinyin": "Shùliàng",
+          "pt": "quantidade"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "Shíjiān",
+          "pt": "tempo"
+        },
+        {
+          "hanzi": "成本",
+          "pinyin": "Chéngběn",
+          "pt": "custo"
+        },
+        {
+          "hanzi": "安全",
+          "pinyin": "Ānquán",
+          "pt": "segurança"
+        },
+        {
+          "hanzi": "质量",
+          "pinyin": "Zhìliàng",
+          "pt": "qualidade"
+        }
+      ],
+      "explanation_pt": "Este vocabulário introduz conversas profissionais simples; termos técnicos exigem módulos específicos.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安全很重要，对吗？",
+          "pinyin": "Ānquán hěn zhòngyào, duì ma?",
+          "pt": "Segurança é muito importante, certo?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，安全第一。",
+          "pinyin": "Duì, ānquán dì-yī.",
+          "pt": "Sim, segurança em primeiro lugar."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "数量",
+            "pause_ms": 900
+          },
+          {
+            "text": "时间",
+            "pause_ms": 900
+          },
+          {
+            "text": "成本",
+            "pause_ms": 900
+          },
+          {
+            "text": "安全",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "安全很重要，对吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "对，安全第一。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “数量”?",
+        "options": [
+          "quantidade",
+          "qualidade",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "数量 (Shùliàng) significa quantidade."
+      },
+      "writing_task": "Copie 数量 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m10l01",
+      "module_id": "m10",
+      "module": "Viagens e hospedagem",
+      "lesson_number": 1,
+      "title": "No aeroporto",
+      "objective": "Aprender e utilizar o vocabulário de no aeroporto em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "机场",
+          "pinyin": "Jīchǎng",
+          "pt": "aeroporto"
+        },
+        {
+          "hanzi": "护照",
+          "pinyin": "Hùzhào",
+          "pt": "passaporte"
+        },
+        {
+          "hanzi": "飞机票",
+          "pinyin": "Fēijīpiào",
+          "pt": "passagem aérea"
+        },
+        {
+          "hanzi": "行李",
+          "pinyin": "Xíngli",
+          "pt": "bagagem"
+        },
+        {
+          "hanzi": "登机口",
+          "pinyin": "Dēngjīkǒu",
+          "pt": "portão de embarque"
+        }
+      ],
+      "explanation_pt": "请问，登机口在哪里？= Com licença, onde fica o portão de embarque?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你的飞机几点？",
+          "pinyin": "Nǐ de fēijī jǐ diǎn?",
+          "pt": "A que horas é seu voo?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "下午三点。",
+          "pinyin": "Xiàwǔ sān diǎn.",
+          "pt": "Às três da tarde."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "机场",
+            "pause_ms": 900
+          },
+          {
+            "text": "护照",
+            "pause_ms": 900
+          },
+          {
+            "text": "飞机票",
+            "pause_ms": 900
+          },
+          {
+            "text": "行李",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你的飞机几点？"
+          },
+          {
+            "speaker": "B",
+            "text": "下午三点。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “机场”?",
+        "options": [
+          "aeroporto",
+          "portão de embarque",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "机场 (Jīchǎng) significa aeroporto."
+      },
+      "writing_task": "Copie 机场 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m10l02",
+      "module_id": "m10",
+      "module": "Viagens e hospedagem",
+      "lesson_number": 2,
+      "title": "Hotel e reserva",
+      "objective": "Aprender e utilizar o vocabulário de hotel e reserva em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "酒店",
+          "pinyin": "Jiǔdiàn",
+          "pt": "hotel"
+        },
+        {
+          "hanzi": "预订",
+          "pinyin": "Yùdìng",
+          "pt": "reservar"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "Fángjiān",
+          "pt": "quarto"
+        },
+        {
+          "hanzi": "单人间",
+          "pinyin": "Dānrénjiān",
+          "pt": "quarto individual"
+        },
+        {
+          "hanzi": "双人间",
+          "pinyin": "Shuāngrénjiān",
+          "pt": "quarto duplo"
+        }
+      ],
+      "explanation_pt": "我预订了一个房间。Wǒ yùdìng le yí ge fángjiān. = Reservei um quarto.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你预订酒店了吗？",
+          "pinyin": "Nǐ yùdìng jiǔdiàn le ma?",
+          "pt": "Você reservou o hotel?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "预订了一个房间。",
+          "pinyin": "Yùdìng le yí ge fángjiān.",
+          "pt": "Reservei um quarto."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "酒店",
+            "pause_ms": 900
+          },
+          {
+            "text": "预订",
+            "pause_ms": 900
+          },
+          {
+            "text": "房间",
+            "pause_ms": 900
+          },
+          {
+            "text": "单人间",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你预订酒店了吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "预订了一个房间。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “酒店”?",
+        "options": [
+          "hotel",
+          "quarto duplo",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "酒店 (Jiǔdiàn) significa hotel."
+      },
+      "writing_task": "Copie 酒店 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m10l03",
+      "module_id": "m10",
+      "module": "Viagens e hospedagem",
+      "lesson_number": 3,
+      "title": "Check-in",
+      "objective": "Aprender e utilizar o vocabulário de check-in em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "入住",
+          "pinyin": "Rùzhù",
+          "pt": "fazer check-in/hospedar-se"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "Míngzi",
+          "pt": "nome"
+        },
+        {
+          "hanzi": "护照",
+          "pinyin": "Hùzhào",
+          "pt": "passaporte"
+        },
+        {
+          "hanzi": "订单",
+          "pinyin": "Dìngdān",
+          "pt": "reserva/pedido"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "Xièxie",
+          "pt": "obrigado"
+        }
+      ],
+      "explanation_pt": "请问，您的名字是什么？= Qual é o seu nome? (forma polida) .",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请问，您的名字是什么？",
+          "pinyin": "Qǐngwèn, nín de míngzi shì shénme?",
+          "pt": "Com licença, qual é o seu nome?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我叫保罗。",
+          "pinyin": "Wǒ jiào Bǎoluó.",
+          "pt": "Eu me chamo Paulo."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "入住",
+            "pause_ms": 900
+          },
+          {
+            "text": "名字",
+            "pause_ms": 900
+          },
+          {
+            "text": "护照",
+            "pause_ms": 900
+          },
+          {
+            "text": "订单",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "请问，您的名字是什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我叫保罗。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “入住”?",
+        "options": [
+          "fazer check-in/hospedar-se",
+          "obrigado",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "入住 (Rùzhù) significa fazer check-in/hospedar-se."
+      },
+      "writing_task": "Copie 入住 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m10l04",
+      "module_id": "m10",
+      "module": "Viagens e hospedagem",
+      "lesson_number": 4,
+      "title": "Deslocamento na viagem",
+      "objective": "Aprender e utilizar o vocabulário de deslocamento na viagem em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "地图",
+          "pinyin": "Dìtú",
+          "pt": "mapa"
+        },
+        {
+          "hanzi": "地址",
+          "pinyin": "Dìzhǐ",
+          "pt": "endereço"
+        },
+        {
+          "hanzi": "机场巴士",
+          "pinyin": "Jīchǎng bāshì",
+          "pt": "ônibus do aeroporto"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "Dào",
+          "pt": "chegar a"
+        },
+        {
+          "hanzi": "帮忙",
+          "pinyin": "Bāngmáng",
+          "pt": "ajudar"
+        }
+      ],
+      "explanation_pt": "请帮我叫出租车。Qǐng bāng wǒ jiào chūzūchē. = Por favor, chame um táxi para mim.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请帮我叫出租车。",
+          "pinyin": "Qǐng bāng wǒ jiào chūzūchē.",
+          "pt": "Por favor, chame um táxi para mim."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的，没问题。",
+          "pinyin": "Hǎo de, méi wèntí.",
+          "pt": "Claro, sem problema."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "地图",
+            "pause_ms": 900
+          },
+          {
+            "text": "地址",
+            "pause_ms": 900
+          },
+          {
+            "text": "机场巴士",
+            "pause_ms": 900
+          },
+          {
+            "text": "到",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "请帮我叫出租车。"
+          },
+          {
+            "speaker": "B",
+            "text": "好的，没问题。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “地图”?",
+        "options": [
+          "mapa",
+          "ajudar",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "地图 (Dìtú) significa mapa."
+      },
+      "writing_task": "Copie 地图 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m10l05",
+      "module_id": "m10",
+      "module": "Viagens e hospedagem",
+      "lesson_number": 5,
+      "title": "Emergências e saúde na viagem",
+      "objective": "Aprender e utilizar o vocabulário de emergências e saúde na viagem em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "帮助",
+          "pinyin": "Bāngzhù",
+          "pt": "ajuda"
+        },
+        {
+          "hanzi": "警察",
+          "pinyin": "Jǐngchá",
+          "pt": "polícia"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "Yīyuàn",
+          "pt": "hospital"
+        },
+        {
+          "hanzi": "不舒服",
+          "pinyin": "Bù shūfu",
+          "pt": "sentir-se mal"
+        },
+        {
+          "hanzi": "紧急",
+          "pinyin": "Jǐnjí",
+          "pt": "urgente"
+        }
+      ],
+      "explanation_pt": "Se estiver em perigo, procure os serviços locais de emergência. As frases são apoio linguístico, não substituem assistência profissional.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "我不舒服。医院在哪里？",
+          "pinyin": "Wǒ bù shūfu. Yīyuàn zài nǎlǐ?",
+          "pt": "Não estou me sentindo bem. Onde fica o hospital?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我帮你。",
+          "pinyin": "Wǒ bāng nǐ.",
+          "pt": "Vou ajudar você."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "帮助",
+            "pause_ms": 900
+          },
+          {
+            "text": "警察",
+            "pause_ms": 900
+          },
+          {
+            "text": "医院",
+            "pause_ms": 900
+          },
+          {
+            "text": "不舒服",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "我不舒服。医院在哪里？"
+          },
+          {
+            "speaker": "B",
+            "text": "我帮你。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “帮助”?",
+        "options": [
+          "ajuda",
+          "urgente",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "帮助 (Bāngzhù) significa ajuda."
+      },
+      "writing_task": "Copie 帮助 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m11l01",
+      "module_id": "m11",
+      "module": "Construção de conversas",
+      "lesson_number": 1,
+      "title": "Palavras interrogativas",
+      "objective": "Aprender e utilizar o vocabulário de palavras interrogativas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "谁",
+          "pinyin": "Shéi",
+          "pt": "quem"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "Shénme",
+          "pt": "o que/qual"
+        },
+        {
+          "hanzi": "哪里",
+          "pinyin": "Nǎlǐ",
+          "pt": "onde"
+        },
+        {
+          "hanzi": "什么时候",
+          "pinyin": "Shénme shíhou",
+          "pt": "quando"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "Wèishénme",
+          "pt": "por quê"
+        }
+      ],
+      "explanation_pt": "Em geral, a palavra interrogativa ocupa na frase a posição da informação perguntada.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "pt": "Quem é ele?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou.",
+          "pt": "Ele é meu amigo."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "谁",
+            "pause_ms": 900
+          },
+          {
+            "text": "什么",
+            "pause_ms": 900
+          },
+          {
+            "text": "哪里",
+            "pause_ms": 900
+          },
+          {
+            "text": "什么时候",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "他是谁？"
+          },
+          {
+            "speaker": "B",
+            "text": "他是我的朋友。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “谁”?",
+        "options": [
+          "quem",
+          "por quê",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "谁 (Shéi) significa quem."
+      },
+      "writing_task": "Copie 谁 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m11l02",
+      "module_id": "m11",
+      "module": "Construção de conversas",
+      "lesson_number": 2,
+      "title": "Conectores simples",
+      "objective": "Aprender e utilizar o vocabulário de conectores simples em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "和",
+          "pinyin": "Hé",
+          "pt": "e"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "Dànshì",
+          "pt": "mas"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "Yīnwèi",
+          "pt": "porque"
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "Suǒyǐ",
+          "pt": "por isso"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "Yě",
+          "pt": "também"
+        }
+      ],
+      "explanation_pt": "因为…所以… = porque… por isso…",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "pt": "O que você quer comer?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想吃米饭和菜。",
+          "pinyin": "Wǒ xiǎng chī mǐfàn hé cài.",
+          "pt": "Quero comer arroz e verduras."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "和",
+            "pause_ms": 900
+          },
+          {
+            "text": "但是",
+            "pause_ms": 900
+          },
+          {
+            "text": "因为",
+            "pause_ms": 900
+          },
+          {
+            "text": "所以",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你想吃什么？"
+          },
+          {
+            "speaker": "B",
+            "text": "我想吃米饭和菜。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “和”?",
+        "options": [
+          "e",
+          "também",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "和 (Hé) significa e."
+      },
+      "writing_task": "Copie 和 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m11l03",
+      "module_id": "m11",
+      "module": "Construção de conversas",
+      "lesson_number": 3,
+      "title": "Fazer convites",
+      "objective": "Aprender e utilizar o vocabulário de fazer convites em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "一起",
+          "pinyin": "Yìqǐ",
+          "pt": "juntos"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "Qù",
+          "pt": "ir"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "Xiǎng",
+          "pt": "querer/pensar"
+        },
+        {
+          "hanzi": "有空",
+          "pinyin": "Yǒu kòng",
+          "pt": "estar livre"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "Ba",
+          "pt": "partícula de sugestão"
+        }
+      ],
+      "explanation_pt": "我们一起去吧。Wǒmen yìqǐ qù ba. = Vamos juntos.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你为什么学习中文？",
+          "pinyin": "Nǐ wèishénme xuéxí Zhōngwén?",
+          "pt": "Por que você estuda chinês?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "因为我喜欢中国。",
+          "pinyin": "Yīnwèi wǒ xǐhuan Zhōngguó.",
+          "pt": "Porque gosto da China."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "一起",
+            "pause_ms": 900
+          },
+          {
+            "text": "去",
+            "pause_ms": 900
+          },
+          {
+            "text": "想",
+            "pause_ms": 900
+          },
+          {
+            "text": "有空",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你为什么学习中文？"
+          },
+          {
+            "speaker": "B",
+            "text": "因为我喜欢中国。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “一起”?",
+        "options": [
+          "juntos",
+          "partícula de sugestão",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "一起 (Yìqǐ) significa juntos."
+      },
+      "writing_task": "Copie 一起 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m11l04",
+      "module_id": "m11",
+      "module": "Construção de conversas",
+      "lesson_number": 4,
+      "title": "Manter uma conversa",
+      "objective": "Aprender e utilizar o vocabulário de manter uma conversa em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "真的",
+          "pinyin": "Zhēn de",
+          "pt": "de verdade"
+        },
+        {
+          "hanzi": "当然",
+          "pinyin": "Dāngrán",
+          "pt": "claro"
+        },
+        {
+          "hanzi": "可能",
+          "pinyin": "Kěnéng",
+          "pt": "talvez/possível"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "Juéde",
+          "pt": "achar/sentir"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "Zěnmeyàng",
+          "pt": "como/que tal"
+        }
+      ],
+      "explanation_pt": "你觉得怎么样？Nǐ juéde zěnmeyàng? = O que você acha?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "我们周末一起去吧？",
+          "pinyin": "Wǒmen zhōumò yìqǐ qù ba?",
+          "pt": "Vamos juntos no fim de semana?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "当然可以！",
+          "pinyin": "Dāngrán kěyǐ!",
+          "pt": "Claro que sim!"
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "真的",
+            "pause_ms": 900
+          },
+          {
+            "text": "当然",
+            "pause_ms": 900
+          },
+          {
+            "text": "可能",
+            "pause_ms": 900
+          },
+          {
+            "text": "觉得",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "我们周末一起去吧？"
+          },
+          {
+            "speaker": "B",
+            "text": "当然可以！"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “真的”?",
+        "options": [
+          "de verdade",
+          "como/que tal",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "真的 (Zhēn de) significa de verdade."
+      },
+      "writing_task": "Copie 真的 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m11l05",
+      "module_id": "m11",
+      "module": "Construção de conversas",
+      "lesson_number": 5,
+      "title": "Diálogo integrado",
+      "objective": "Aprender e utilizar o vocabulário de diálogo integrado em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "认识",
+          "pinyin": "Rènshi",
+          "pt": "conhecer"
+        },
+        {
+          "hanzi": "很高兴",
+          "pinyin": "Hěn gāoxìng",
+          "pt": "muito feliz"
+        },
+        {
+          "hanzi": "有意思",
+          "pinyin": "Yǒu yìsi",
+          "pt": "interessante"
+        },
+        {
+          "hanzi": "下次",
+          "pinyin": "Xiàcì",
+          "pt": "na próxima vez"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "Zàijiàn",
+          "pt": "até logo"
+        }
+      ],
+      "explanation_pt": "很高兴认识你。Hěn gāoxìng rènshi nǐ. = Muito prazer em conhecer você.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你觉得中文怎么样？",
+          "pinyin": "Nǐ juéde Zhōngwén zěnmeyàng?",
+          "pt": "O que você acha do chinês?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我觉得很有意思。",
+          "pinyin": "Wǒ juéde hěn yǒu yìsi.",
+          "pt": "Acho muito interessante."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "认识",
+            "pause_ms": 900
+          },
+          {
+            "text": "很高兴",
+            "pause_ms": 900
+          },
+          {
+            "text": "有意思",
+            "pause_ms": 900
+          },
+          {
+            "text": "下次",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你觉得中文怎么样？"
+          },
+          {
+            "speaker": "B",
+            "text": "我觉得很有意思。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “认识”?",
+        "options": [
+          "conhecer",
+          "até logo",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "认识 (Rènshi) significa conhecer."
+      },
+      "writing_task": "Copie 认识 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m12l01",
+      "module_id": "m12",
+      "module": "Revisão e avaliação final",
+      "lesson_number": 1,
+      "title": "Revisão de pronúncia",
+      "objective": "Aprender e utilizar o vocabulário de revisão de pronúncia em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "一",
+          "pinyin": "Yī",
+          "pt": "um"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "Wǔ",
+          "pt": "cinco"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "Sì",
+          "pt": "quatro"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "Shí",
+          "pt": "dez"
+        }
+      ],
+      "explanation_pt": "Revise pares de sons que confundem falantes de português e pratique os tons com áudio.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！你会说中文吗？",
+          "pinyin": "Nǐ hǎo! Nǐ huì shuō Zhōngwén ma?",
+          "pt": "Olá! Você sabe falar chinês?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我会说一点儿。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr.",
+          "pt": "Sei falar um pouquinho."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "一",
+            "pause_ms": 900
+          },
+          {
+            "text": "五",
+            "pause_ms": 900
+          },
+          {
+            "text": "四",
+            "pause_ms": 900
+          },
+          {
+            "text": "十",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你好！你会说中文吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我会说一点儿。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “一”?",
+        "options": [
+          "um",
+          "dez",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "一 (Yī) significa um."
+      },
+      "writing_task": "Copie 一 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m12l02",
+      "module_id": "m12",
+      "module": "Revisão e avaliação final",
+      "lesson_number": 2,
+      "title": "Revisão de estruturas",
+      "objective": "Aprender e utilizar o vocabulário de revisão de estruturas em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "我是…",
+          "pinyin": "Wǒ shì…",
+          "pt": "Eu sou…"
+        },
+        {
+          "hanzi": "我有…",
+          "pinyin": "Wǒ yǒu…",
+          "pt": "Eu tenho…"
+        },
+        {
+          "hanzi": "我喜欢…",
+          "pinyin": "Wǒ xǐhuan…",
+          "pt": "Eu gosto de…"
+        },
+        {
+          "hanzi": "我想…",
+          "pinyin": "Wǒ xiǎng…",
+          "pt": "Eu quero/penso…"
+        }
+      ],
+      "explanation_pt": "Monte frases substituindo o complemento e leia em voz alta.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你听得懂吗？",
+          "pinyin": "Nǐ tīng de dǒng ma?",
+          "pt": "Você consegue entender ao ouvir?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我听得懂一点儿。",
+          "pinyin": "Wǒ tīng de dǒng yìdiǎnr.",
+          "pt": "Consigo entender um pouco."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "我是…",
+            "pause_ms": 900
+          },
+          {
+            "text": "我有…",
+            "pause_ms": 900
+          },
+          {
+            "text": "我喜欢…",
+            "pause_ms": 900
+          },
+          {
+            "text": "我想…",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你听得懂吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我听得懂一点儿。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “我是…”?",
+        "options": [
+          "Eu sou…",
+          "Eu quero/penso…",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "我是… (Wǒ shì…) significa Eu sou…."
+      },
+      "writing_task": "Copie 我是… três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m12l03",
+      "module_id": "m12",
+      "module": "Revisão e avaliação final",
+      "lesson_number": 3,
+      "title": "Leitura guiada",
+      "objective": "Aprender e utilizar o vocabulário de leitura guiada em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "今天",
+          "pinyin": "Jīntiān",
+          "pt": "hoje"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "Péngyou",
+          "pt": "amigo"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "Yìqǐ",
+          "pt": "juntos"
+        },
+        {
+          "hanzi": "吃饭",
+          "pinyin": "Chīfàn",
+          "pt": "fazer uma refeição"
+        }
+      ],
+      "explanation_pt": "Leia textos curtos sem olhar primeiro a tradução; depois confira o sentido.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请读这段文字。",
+          "pinyin": "Qǐng dú zhè duàn wénzì.",
+          "pt": "Por favor, leia este trecho."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的，我试试。",
+          "pinyin": "Hǎo de, wǒ shìshi.",
+          "pt": "Claro, vou tentar."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "今天",
+            "pause_ms": 900
+          },
+          {
+            "text": "朋友",
+            "pause_ms": 900
+          },
+          {
+            "text": "一起",
+            "pause_ms": 900
+          },
+          {
+            "text": "吃饭",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "请读这段文字。"
+          },
+          {
+            "speaker": "B",
+            "text": "好的，我试试。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “今天”?",
+        "options": [
+          "hoje",
+          "fazer uma refeição",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "今天 (Jīntiān) significa hoje."
+      },
+      "writing_task": "Copie 今天 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m12l04",
+      "module_id": "m12",
+      "module": "Revisão e avaliação final",
+      "lesson_number": 4,
+      "title": "Simulação de situações",
+      "objective": "Aprender e utilizar o vocabulário de simulação de situações em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "你好",
+          "pinyin": "Nǐ hǎo",
+          "pt": "olá"
+        },
+        {
+          "hanzi": "请问",
+          "pinyin": "Qǐngwèn",
+          "pt": "com licença"
+        },
+        {
+          "hanzi": "多少钱",
+          "pinyin": "Duōshao qián",
+          "pt": "quanto custa?"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "Xièxie",
+          "pt": "obrigado"
+        }
+      ],
+      "explanation_pt": "Simule apresentação, restaurante, compras e pedido de direções.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你会写汉字吗？",
+          "pinyin": "Nǐ huì xiě Hànzì ma?",
+          "pt": "Você sabe escrever caracteres chineses?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我会写一些简单的汉字。",
+          "pinyin": "Wǒ huì xiě yìxiē jiǎndān de Hànzì.",
+          "pt": "Sei escrever alguns caracteres simples."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "你好",
+            "pause_ms": 900
+          },
+          {
+            "text": "请问",
+            "pause_ms": 900
+          },
+          {
+            "text": "多少钱",
+            "pause_ms": 900
+          },
+          {
+            "text": "谢谢",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "你会写汉字吗？"
+          },
+          {
+            "speaker": "B",
+            "text": "我会写一些简单的汉字。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “你好”?",
+        "options": [
+          "olá",
+          "obrigado",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "你好 (Nǐ hǎo) significa olá."
+      },
+      "writing_task": "Copie 你好 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    },
+    {
+      "id": "m12l05",
+      "module_id": "m12",
+      "module": "Revisão e avaliação final",
+      "lesson_number": 5,
+      "title": "Avaliação final A1",
+      "objective": "Aprender e utilizar o vocabulário de avaliação final a1 em situações simples.",
+      "vocabulary": [
+        {
+          "hanzi": "听",
+          "pinyin": "Tīng",
+          "pt": "escutar"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "Shuō",
+          "pt": "falar"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "Dú",
+          "pt": "ler"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "Xiě",
+          "pt": "escrever"
+        }
+      ],
+      "explanation_pt": "A avaliação deve combinar escuta, fala, leitura e escrita. O curso é introdutório e não equivale a certificação oficial HSK.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "恭喜你完成课程！",
+          "pinyin": "Gōngxǐ nǐ wánchéng kèchéng!",
+          "pt": "Parabéns por concluir o curso!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！我会继续学习。",
+          "pinyin": "Xièxie! Wǒ huì jìxù xuéxí.",
+          "pt": "Obrigado(a)! Vou continuar estudando."
+        }
+      ],
+      "audio_script": {
+        "slow": [
+          {
+            "text": "听",
+            "pause_ms": 900
+          },
+          {
+            "text": "说",
+            "pause_ms": 900
+          },
+          {
+            "text": "读",
+            "pause_ms": 900
+          },
+          {
+            "text": "写",
+            "pause_ms": 900
+          }
+        ],
+        "natural": [
+          {
+            "speaker": "A",
+            "text": "恭喜你完成课程！"
+          },
+          {
+            "speaker": "B",
+            "text": "谢谢！我会继续学习。"
+          }
+        ],
+        "instruction": "Ouça primeiro sem ler o Pinyin; depois acompanhe e repita. Gravações nativas devem substituir TTS antes do lançamento comercial."
+      },
+      "exercise": {
+        "type": "translation_choice",
+        "prompt": "Qual é o significado de “听”?",
+        "options": [
+          "escutar",
+          "escrever",
+          "Até logo"
+        ],
+        "answer_index": 0,
+        "explanation": "听 (Tīng) significa escutar."
+      },
+      "writing_task": "Copie 听 três vezes, observando a ordem correta dos traços.",
+      "review_prompt": "Crie uma frase própria usando pelo menos uma palavra desta aula."
+    }
+  ]
+}

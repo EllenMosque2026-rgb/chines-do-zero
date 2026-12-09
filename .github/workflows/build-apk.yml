@@ -20,13 +20,11 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Montar pasta do app
-        run: |
-          mkdir -p www
-          cp index.html course.json icon.png www/
-
       - name: Instalar dependências
         run: npm install
+
+      - name: Montar pasta do app
+        run: python3 make_www.py
 
       - name: Criar projeto Android
         run: npx cap add android
